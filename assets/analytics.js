@@ -24,6 +24,9 @@
     if (!link) return;
     const url = new URL(link.href, location.href);
     const context = {link_path: url.pathname, cta_location: link.dataset.location || location.pathname};
+    if (url.origin === location.origin && [ '/uk/cold-outbound/', '/uk/services/ukraine-market-entry/' ].includes(url.pathname) && url.pathname !== location.pathname) {
+      window.bbTrack('service_click', context);
+    }
     if (url.hostname === 'calendar.app.google' || url.hostname === 'calendar.google.com') {
       window.bbTrack('book_call', context); // Calendar click only, not a completed booking.
     } else if (/\.pdf$/i.test(url.pathname)) {
