@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Побудова холодного B2B-аутрічу: ICP, пошук компаній, повідомлення, послідовності, CRM, запуск і розвиток команди. Обговоріть проєкт із Богданом Бейсюком.">
+<meta name="author" content="Богдан Бейсюк">
+<meta property="og:title" content="Холодний аутріч для B2B-компаній — Богдан Бейсюк">
+<meta property="og:description" content="Побудова холодного B2B-аутрічу: ICP, пошук компаній, повідомлення, послідовності, CRM, запуск і розвиток команди. Обговоріть проєкт із Богданом Бейсюком.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bohdanbeisiuk.com/uk/cold-outbound/">
+<meta property="og:image" content="https://bohdanbeisiuk.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Холодний аутріч для B2B-компаній — Богдан Бейсюк</title>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&amp;family=DM+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0d1f3c;
+    --navy-mid: #1a3558;
+    --navy-light: #162d52;
+    --gold: #c9a84c;
+    --gold-light: #e8c97a;
+    --cream: #162d52;
+    --warm-white: #0d1f3c;
+    --text: #ffffff;
+    --muted: #a8b8cc;
+    --card-bg: #1a3558;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--warm-white);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ── NAVBAR ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; height: 70px;
+    background: rgba(13, 31, 60, 0.95);
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 60px; z-index: 1000; backdrop-filter: blur(10px);
+  }
+  .nav-logo { font-family: 'Playfair Display', serif; font-size: 19px; font-weight: 700; color: #ffffff; text-decoration: none; }
+  .nav-logo span { color: var(--gold); }
+  .nav-links { display: flex; gap: 36px; list-style: none; align-items: center; }
+  .nav-links a { font-size: 13px; color: rgba(255,255,255,0.7); text-decoration: none; font-weight: 500; transition: color 0.2s ease; letter-spacing: 0.5px; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta { background: var(--gold); color: #fff; padding: 10px 20px; border-radius: 3px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.4px; }
+  .nav-cta:hover { color: #fff !important; background: var(--gold-light); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 90vh; background: #0d1f3c; display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden; padding-top: 70px;
+  }
+  .hero::before { content: ''; position: absolute; top: -200px; right: -200px; width: 700px; height: 700px; border-radius: 50%; background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%); pointer-events: none; }
+  .hero::after { content: ''; position: absolute; bottom: -100px; left: -100px; width: 500px; height: 500px; border-radius: 50%; background: radial-gradient(circle, rgba(201,168,76,0.05) 0%, transparent 70%); pointer-events: none; }
+
+  .hero-left { display: flex; flex-direction: column; align-items: center; text-align: center; justify-content: center; padding: 60px 80px; max-width: 780px; position: relative; z-index: 2; opacity: 0; transform: translateY(20px); animation: slideIn 0.9s ease forwards 0.2s; }
+  .hero-tag { display: inline-flex; align-items: center; gap: 10px; color: var(--gold); font-size: 11px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 28px; }
+  .hero-tag::before { content: ''; width: 32px; height: 1px; background: var(--gold); }
+
+  h1 { font-family: 'Playfair Display', serif; font-size: clamp(48px, 6.5vw, 78px); font-weight: 900; color: #ffffff; line-height: 1.1; margin-bottom: 12px; }
+  h1 span { color: var(--gold); display: block; }
+
+  .hero-subtitle { font-size: 15px; color: rgba(255,255,255,0.55); font-weight: 300; letter-spacing: 1px; margin-bottom: 36px; }
+  .hero-summary { font-size: 15.5px; color: rgba(255,255,255,0.78); line-height: 1.75; max-width: 560px; margin: 0 auto 48px; font-weight: 300; }
+  .hero-summary strong { color: var(--gold-light); font-weight: 500; }
+
+  .hero-cta { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.5px; border-radius: 4px; cursor: pointer; transition: all 0.3s ease; text-decoration: none; border: none; }
+  .btn-gold { background: var(--gold); color: #ffffff; }
+  .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,168,76,0.35); }
+  .btn-outline { background: transparent; color: rgba(255,255,255,0.8); border: 1.5px solid rgba(255,255,255,0.25); }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+
+  .icon-badge { width: 52px; height: 52px; border-radius: 50%; background: rgba(201,168,76,0.08); border: 1px solid rgba(201,168,76,0.3); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+  .icon-badge svg { width: 26px; height: 26px; }
+  .case-study-icon { width: 40px; height: 40px; border-radius: 50%; background: rgba(201,168,76,0.08); border: 1px solid rgba(201,168,76,0.3); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .case-study-icon svg { width: 20px; height: 20px; }
+
+  /* ── SECTIONS ── */
+  section { padding: 140px 0; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 60px; }
+
+  .section-label { display: flex; align-items: center; gap: 14px; color: var(--gold); font-size: 11px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 16px; }
+  .section-label::after { content: ''; flex: 1; height: 1px; background: linear-gradient(to right, rgba(201,168,76,0.4), transparent); }
+
+  h2 { font-family: 'Playfair Display', serif; font-size: clamp(32px, 4vw, 52px); font-weight: 700; color: #ffffff; margin-bottom: 24px; line-height: 1.1; }
+  .section-intro { font-size: 15px; color: rgba(255,255,255,0.7); max-width: 620px; line-height: 1.8; margin-bottom: 60px; font-weight: 300; }
+  h3 { font-family: 'Playfair Display', serif; font-size: 18px; color: #ffffff; margin-bottom: 10px; }
+
+  /* ── WHO IT'S FOR ── */
+  .who-section { background: var(--cream); }
+  .who-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+  .who-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.2); border-radius: 6px; padding: 30px; transition: all 0.3s ease; }
+  .who-card:hover { border-color: rgba(201,168,76,0.4); transform: translateY(-4px); }
+  .who-card h3 { font-size: 16.5px; margin-bottom: 8px; }
+  .who-card p { font-size: 13px; color: rgba(255,255,255,0.65); line-height: 1.7; }
+
+  /* ── THE PROBLEM ── */
+  .problem-section { background: var(--warm-white); }
+  .problem-list { display: flex; flex-direction: column; gap: 0; max-width: 780px; }
+  .problem-item { display: grid; grid-template-columns: 44px 1fr; gap: 20px; padding: 26px 0; border-bottom: 1px solid rgba(201,168,76,0.15); }
+  .problem-item:first-child { border-top: 1px solid rgba(201,168,76,0.15); }
+  .problem-num { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; color: var(--gold); }
+  .problem-item h3 { font-size: 16.5px; margin-bottom: 8px; }
+  .problem-item p { font-size: 13.5px; color: rgba(255,255,255,0.65); line-height: 1.75; max-width: 540px; }
+
+  /* ── HOW I HELP / PROCESS ── */
+  .help-section { background: var(--cream); }
+  .help-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; }
+  .help-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.2); border-radius: 8px; padding: 40px; transition: all 0.4s ease; position: relative; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+  .help-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--gold), transparent); opacity: 0; transition: opacity 0.3s ease; }
+  .help-card:hover::before { opacity: 1; }
+  .help-card:hover { transform: translateY(-8px); box-shadow: 0 12px 32px rgba(26,58,82,0.15); border-color: rgba(201,168,76,0.4); }
+  .help-step { color: var(--gold); font-size: 12px; font-weight: 600; letter-spacing: 1.5px; margin-bottom: 12px; }
+  .help-card h3 { font-size: 20px; margin-bottom: 12px; color: #ffffff; }
+  .help-card p { font-size: 14px; color: rgba(255,255,255,0.7); line-height: 1.8; margin-bottom: 20px; }
+  .help-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .help-list li { font-size: 13px; color: #ffffff; padding-left: 20px; position: relative; }
+  .help-list li::before { content: '✓'; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+
+  /* ── OFFER / SCOPE ── */
+  .offer-section { background: var(--warm-white); }
+  .offer-box { background: rgba(255,255,255,0.03); border: 1px solid rgba(201,168,76,0.25); border-radius: 8px; max-width: 820px; overflow: hidden; }
+  .offer-row { display: grid; grid-template-columns: 200px 1fr; border-bottom: 1px solid rgba(201,168,76,0.15); }
+  .offer-row:last-child { border-bottom: none; }
+  .offer-row .k { padding: 22px 26px; font-size: 11.5px; color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; border-right: 1px solid rgba(201,168,76,0.15); }
+  .offer-row .v { padding: 22px 26px; font-size: 14px; color: rgba(255,255,255,0.75); line-height: 1.8; }
+  .offer-cta { margin-top: 36px; display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+  .offer-cta p { font-size: 13px; color: rgba(255,255,255,0.55); max-width: 320px; line-height: 1.7; }
+
+  /* ── CASE STUDY ── */
+  .case-studies-section { background: var(--cream); }
+  .case-studies-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 28px; }
+  .case-study-card { background: var(--warm-white); border: 1px solid rgba(201,168,76,0.2); border-radius: 6px; padding: 40px; transition: all 0.4s ease; position: relative; overflow: hidden; box-shadow: 0 2px 8px rgba(26,58,82,0.06); }
+  .case-study-card:hover { background: rgba(255,255,255,0.04); border-color: rgba(201,168,76,0.4); transform: translateY(-4px); box-shadow: 0 8px 24px rgba(26,58,82,0.12); }
+  .case-study-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+  .case-study-meta-left { display: flex; align-items: center; gap: 14px; }
+  .case-study-company { font-size: 12px; color: var(--gold); font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
+  .case-study-period { font-size: 11px; color: rgba(255,255,255,0.7); letter-spacing: 0.5px; }
+  .case-study-challenge { margin-bottom: 20px; }
+  .case-study-challenge-label { font-size: 11px; color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+  .case-study-challenge p { font-size: 13.5px; color: #ffffff; line-height: 1.6; }
+  .case-study-result { background: rgba(201,168,76,0.08); border-left: 3px solid var(--gold); padding: 16px; border-radius: 2px; }
+  .case-study-result-label { font-size: 10px; color: var(--gold); font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; }
+  .case-study-result p { font-size: 13px; color: #ffffff; font-weight: 500; line-height: 1.5; }
+
+  /* ── ACHIEVEMENTS ── */
+  .achievements-section { background: var(--warm-white); position: relative; overflow: hidden; }
+  .achievements-section::before { content: ''; position: absolute; top: -300px; right: -300px; width: 800px; height: 800px; border-radius: 50%; background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 60%); }
+  .achievements-section h2, .achievements-section .section-label, .achievements-section .section-intro { position: relative; z-index: 1; }
+  .achievements-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; position: relative; z-index: 1; }
+  .achievement-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.2); border-radius: 4px; padding: 36px 28px; text-align: center; transition: all 0.3s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+  .achievement-card:hover { box-shadow: 0 12px 40px rgba(0,0,0,0.3); border-color: var(--gold); transform: translateY(-4px); }
+  .achievement-num { font-family: 'Playfair Display', serif; font-size: 48px; font-weight: 900; color: var(--gold); line-height: 1; margin-bottom: 12px; }
+  .achievement-desc { font-size: 13px; color: rgba(255,255,255,0.7); line-height: 1.6; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-section { background: var(--cream); }
+  .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; }
+  .testimonial-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.2); border-radius: 6px; padding: 32px; transition: all 0.4s ease; position: relative; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+  .testimonial-card:hover { transform: translateY(-8px); box-shadow: 0 12px 32px rgba(0,0,0,0.3); border-color: rgba(201,168,76,0.4); }
+  .testimonial-quote { font-size: 15px; color: rgba(255,255,255,0.85); line-height: 1.8; margin-bottom: 24px; font-style: italic; position: relative; padding-left: 20px; }
+  .testimonial-quote::before { content: '"'; position: absolute; left: 0; top: -10px; font-size: 40px; color: var(--gold); opacity: 0.3; }
+  .testimonial-author { display: flex; align-items: center; gap: 12px; border-top: 1px solid rgba(201,168,76,0.2); padding-top: 16px; }
+  .testimonial-info h4 { font-size: 14px; font-weight: 600; color: #ffffff; margin-bottom: 2px; font-family: 'DM Sans', sans-serif; }
+  .testimonial-info p { font-size: 12px; color: rgba(255,255,255,0.5); font-family: 'DM Sans', sans-serif; }
+  .testimonial-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-size: 11px; color: var(--gold); text-decoration: none; font-weight: 600; letter-spacing: 0.5px; }
+  .testimonial-link:hover { color: var(--gold-light); }
+
+  /* ── TOOLS ── */
+  .tools-section { background: var(--warm-white); }
+  .tools-wrap { display: flex; flex-wrap: wrap; gap: 12px; }
+  .tool-tag { padding: 10px 20px; background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.2); border-radius: 2px; font-size: 13px; font-weight: 500; color: #ffffff; letter-spacing: 0.3px; transition: all 0.25s ease; cursor: default; box-shadow: 0 1px 3px rgba(26, 58, 82, 0.05); }
+  .tool-tag:hover { background: var(--gold); color: #ffffff; border-color: var(--gold); transform: translateY(-2px); box-shadow: 0 4px 12px rgba(201, 168, 76, 0.2); }
+
+  /* ── CONTACT ── */
+  .contact-section { background: var(--cream); }
+  .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: flex-start; }
+  .contact-info h3 { font-size: 24px; margin-bottom: 16px; color: #ffffff; }
+  .contact-text { font-size: 15px; color: rgba(255,255,255,0.7); line-height: 1.8; margin-bottom: 36px; }
+  .contact-details { display: flex; flex-direction: column; gap: 20px; }
+  .contact-detail-row { display: flex; gap: 16px; align-items: flex-start; }
+  .contact-detail-icon { width: 40px; height: 40px; background: rgba(201,168,76,0.15); border: 1px solid rgba(201,168,76,0.3); border-radius: 4px; display: flex; align-items: center; justify-content: center; color: var(--gold); font-size: 18px; flex-shrink: 0; }
+  .contact-detail-content { flex: 1; }
+  .contact-detail-label { font-size: 12px; color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+  .contact-detail-value { font-size: 14px; color: #ffffff; }
+  .contact-detail-value a { color: var(--gold); text-decoration: none; transition: color 0.2s ease; }
+  .contact-detail-value a:hover { color: #ffffff; text-decoration: underline; }
+  .contact-note { font-size: 12.5px; color: rgba(255,255,255,0.45); margin-top: 28px; line-height: 1.7; max-width: 420px; }
+
+  /* ── CONTACT FORM ── */
+  .contact-form { background: var(--warm-white); border: 1px solid rgba(201,168,76,0.2); border-radius: 6px; padding: 40px; box-shadow: 0 2px 8px rgba(26, 58, 82, 0.06); }
+  .contact-form h3 { font-size: 20px; margin-bottom: 24px; color: #ffffff; }
+  .form-group { margin-bottom: 20px; }
+  .form-group label { display: block; font-size: 12px; color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+  .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px 14px; background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.2); border-radius: 4px; color: #ffffff; font-family: 'DM Sans', sans-serif; font-size: 13px; transition: all 0.2s ease; }
+  .form-group input::placeholder, .form-group textarea::placeholder { color: rgba(255,255,255,0.7); }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; background: var(--warm-white); border-color: var(--gold); box-shadow: 0 0 0 2px rgba(201,168,76,0.1); }
+  .form-group textarea { min-height: 100px; resize: vertical; }
+  .form-submit { width: 100%; padding: 14px; background: var(--gold); color: #ffffff; border: none; border-radius: 4px; font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.5px; cursor: pointer; transition: all 0.3s ease; text-transform: uppercase; }
+  .form-submit:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,168,76,0.35); }
+  .form-submit:disabled { opacity: 0.6; cursor: not-allowed; }
+  .form-message { margin-top: 16px; padding: 12px; border-radius: 4px; font-size: 13px; text-align: center; display: none; }
+  .form-message.success { background: rgba(15, 110, 86, 0.15); color: #3ecfa5; border: 1px solid rgba(15, 110, 86, 0.3); display: block; }
+  .form-message.error { background: rgba(169, 45, 45, 0.15); color: #e2726a; border: 1px solid rgba(169, 45, 45, 0.3); display: block; }
+
+  /* ── FOOTER ── */
+  footer { background: var(--warm-white); border-top: 1px solid rgba(201,168,76,0.2); padding: 28px 60px; display: flex; justify-content: space-between; align-items: center; }
+  footer span { font-size: 12px; color: rgba(255,255,255,0.7); letter-spacing: 0.5px; }
+
+  /* ── ANIMATIONS ── */
+  @keyframes slideIn { to { opacity: 1; transform: translateX(0); } }
+  @keyframes fadeIn { to { opacity: 1; } }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    nav { padding: 0 30px; }
+    .nav-links { gap: 20px; }
+    .hero { grid-template-columns: 1fr; padding-top: 70px; }
+    .hero-left { padding: 60px 40px 40px; }
+    .container { padding: 0 30px; }
+    .contact-container { grid-template-columns: 1fr; gap: 40px; }
+    .offer-row { grid-template-columns: 1fr; }
+    .offer-row .k { border-right: none; border-bottom: 1px solid rgba(201,168,76,0.15); }
+    footer { flex-direction: column; gap: 8px; text-align: center; }
+  }
+</style>
+<link rel="stylesheet" href="/assets/mobile.css">
+<script src="/assets/mobile.js" defer></script>
+<link rel="canonical" href="https://bohdanbeisiuk.com/uk/cold-outbound/"><link rel="alternate" hreflang="en" href="https://bohdanbeisiuk.com/cold-outbound/"><link rel="alternate" hreflang="uk" href="https://bohdanbeisiuk.com/uk/cold-outbound/"><link rel="alternate" hreflang="x-default" href="https://bohdanbeisiuk.com/cold-outbound/"><meta property="og:locale" content="uk_UA"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://bohdanbeisiuk.com/uk/cold-outbound/#webpage", "url": "https://bohdanbeisiuk.com/uk/cold-outbound/", "name": "Холодний аутріч для B2B-компаній — Богдан Бейсюк", "description": "Побудова холодного B2B-аутрічу: ICP, пошук компаній, повідомлення, послідовності, CRM, запуск і розвиток команди. Обговоріть проєкт із Богданом Бейсюком.", "inLanguage": "uk", "dateModified": "2026-11-24", "about": {"@id": "https://bohdanbeisiuk.com/#person"}, "mainEntity": {"@id": "https://bohdanbeisiuk.com/uk/cold-outbound/#service"}}, {"@type": "Person", "@id": "https://bohdanbeisiuk.com/#person", "name": "Богдан Бейсюк", "alternateName": "Bohdan Beisiuk", "url": "https://bohdanbeisiuk.com/uk/", "sameAs": ["https://www.linkedin.com/in/bohdan007/"]}, {"@type": "Service", "@id": "https://bohdanbeisiuk.com/uk/cold-outbound/#service", "name": "Аутріч якцілісна система", "description": "Побудова холодного B2B-аутрічу: ICP, пошук компаній, повідомлення, послідовності, CRM, запуск і розвиток команди. Обговоріть проєкт із Богданом Бейсюком.", "url": "https://bohdanbeisiuk.com/uk/cold-outbound/", "provider": {"@id": "https://bohdanbeisiuk.com/#person"}, "areaServed": "Worldwide"}]}</script><link rel="stylesheet" href="/assets/bilingual.css"><script src="/assets/analytics.js"></script></head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="/uk/" class="nav-logo">Богдан Бейсюк <span>· Аутріч</span></a>
+  <div class="bb-language" role="group" aria-label="Мова сайту"><a lang="en" hreflang="en" href="/cold-outbound/" aria-label="English">EN</a><a lang="uk" hreflang="uk" href="/uk/cold-outbound/" aria-label="Українська" aria-current="page">UA</a></div><ul class="nav-links">
+    <li><a href="#help">Процес</a></li>
+    <li><a href="#offer">Пропозиція</a></li>
+    <li><a href="#case-studies">Кейси</a></li>
+    <li><a href="#testimonials">Відгуки</a></li>
+    <li><a href="https://calendar.app.google/8BpJvgW9D6gM1inM9" target="_blank" rel="noopener noreferrer" class="nav-cta">Записатися на розмову</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-left">
+    <div class="hero-tag">Холодний аутріч · Для B2B-компаній</div>
+    <h1>Аутріч як<span>цілісна система</span></h1>
+    <p class="hero-subtitle">ICP · Повідомлення · Послідовності · CRM · Команда</p>
+    <p class="hero-summary">
+      Будую кампанії холодного аутрічу для <strong>B2B-компаній, які хочуть розвивати воронку продажів</strong> — з узгодженими процесами від добору компаній до опрацювання відповідей.
+      <br><br>
+      Використовую досвід розвитку B2B-каталогу від нуля до 14 000 агенцій. Обсяг роботи та вартість визначаємо після короткої розмови про ваш ICP і поточний процес.
+    </p>
+    <div class="hero-cta">
+      <a href="https://calendar.app.google/8BpJvgW9D6gM1inM9" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Записатися на розмову</a>
+      <a href="#help" class="btn btn-outline">Переглянути процес</a>
+    </div>
+  </div>
+</section>
+
+<!-- FREE PLAYBOOK -->
+<section style="background:#142c4d;padding:64px 0;border-top:1px solid #344866;border-bottom:1px solid #344866">
+  <div class="container">
+    <div class="section-label">Почніть із самооцінки</div>
+    <h2>Наскільки готова ваша система аутрічу?</h2>
+    <p style="max-width:760px;color:#d4deea;font-size:19px;line-height:1.75;margin:20px 0 26px">Скористайтеся безкоштовним англомовним посібником, щоб оцінити добір компаній, повідомлення, операційні процеси та відповідальність за воронку. Визначте три пріоритетні покращення до наступної кампанії.</p>
+    <a class="btn btn-gold" href="/uk/resources/outbound-readiness/">Отримати безкоштовний посібник</a>
+  </div>
+</section>
+
+<!-- THE PROBLEM -->
+<section class="problem-section">
+  <div class="container">
+    <div class="section-label">Діагностика</div>
+    <h2>Окремі інструменти ще не створюють систему аутрічу.</h2>
+    <p class="section-intro">Перед побудовою нової системи перевіряю наявний процес. Зокрема, звертаю увагу на три типові проблеми.</p>
+
+    <div class="problem-list">
+      <div class="problem-item">
+        <div class="problem-num">01</div>
+        <div>
+          <h3>Засновник займається аутрічем у вільний час</h3>
+          <p>Людина, яка має вести переговори й укладати угоди, самостійно надсилає листи між іншими завданнями. Роботі бракує регулярності та послідовності.</p>
+        </div>
+      </div>
+      <div class="problem-item">
+        <div class="problem-num">02</div>
+        <div>
+          <h3>Повідомлення не відрізняються від конкурентів</h3>
+          <p>Загальні пропозиції губляться серед схожих звернень. Бракує чіткого ICP, конкретного контексту й доказів того, що ви можете допомогти.</p>
+        </div>
+      </div>
+      <div class="problem-item">
+        <div class="problem-num">03</div>
+        <div>
+          <h3>Аутріч не пов’язаний із воронкою продажів</h3>
+          <p>Відповіді залишаються в особистій пошті замість CRM. Повторні звернення випадкові, результати не вимірюються, а рух уперед залежить від пам’яті однієї людини.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE BUILD -->
+<section class="help-section" id="help">
+  <div class="container">
+    <div class="section-label">Процес</div>
+    <h2>П’ять послідовних етапів.</h2>
+    <p class="section-intro">Підхід спирається на досвід розвитку каталогу від нуля до 14 000 агенцій та адаптується до завдань холодного аутрічу вашої компанії.</p>
+    <div class="help-grid">
+
+      <div class="help-card">
+        <div class="icon-badge">
+          <svg viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="9" stroke="#c9a84c" stroke-width="1.4"></circle>
+            <circle cx="12" cy="12" r="5" stroke="#c9a84c" stroke-width="1.4"></circle>
+            <circle cx="12" cy="12" r="1.6" fill="#c9a84c"></circle>
+          </svg>
+        </div>
+        <div class="help-step">Етап 01</div>
+        <h3>Визначаємо ICP</h3>
+        <p>Які компанії, галузі та події сигналізують про відповідність вашій послузі? Формуємо критерії, за якими можна впевнено включити компанію до списку або виключити її.</p>
+        <ul class="help-list">
+          <li>Цільова галузь і розмір компанії</li>
+          <li>Сигнали потреби та важливі події</li>
+          <li>Пріоритетний список компаній</li>
+        </ul>
+      </div>
+
+      <div class="help-card">
+        <div class="icon-badge">
+          <svg viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="5.5" width="18" height="13" rx="1.5" stroke="#c9a84c" stroke-width="1.4"></rect>
+            <path d="M3.5 6.5L12 13L20.5 6.5" stroke="#c9a84c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+        <div class="help-step">Етап 02</div>
+        <h3>Готуємо повідомлення</h3>
+        <p>Пропозиція, аргументи та докази для конкретного покупця, які демонструють розуміння його бізнесу.</p>
+        <ul class="help-list">
+          <li>Пропозиція та позиціювання</li>
+          <li>Конкретні докази досвіду</li>
+          <li>Перевірка повідомлень у різних сегментах</li>
+        </ul>
+      </div>
+
+      <div class="help-card">
+        <div class="icon-badge">
+          <svg viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="5" cy="6" r="2.2" stroke="#c9a84c" stroke-width="1.4"></circle>
+            <circle cx="19" cy="6" r="2.2" stroke="#c9a84c" stroke-width="1.4"></circle>
+            <circle cx="12" cy="18" r="2.2" stroke="#c9a84c" stroke-width="1.4"></circle>
+            <path d="M6.9 7.2L11 16.2M17.1 7.2L13 16.2M7.2 6H16.8" stroke="#c9a84c" stroke-width="1.2"></path>
+          </svg>
+        </div>
+        <div class="help-step">Етап 03</div>
+        <h3>Будуємо послідовність звернень</h3>
+        <p>Поєднуємо email, LinkedIn і дзвінки з урахуванням того, як ваші покупці ухвалюють рішення.</p>
+        <ul class="help-list">
+          <li>Запуск роботи в кількох каналах</li>
+          <li>Налаштування інструментів аутрічу</li>
+          <li>Доставлення листів і репутація відправника</li>
+        </ul>
+      </div>
+
+      <div class="help-card">
+        <div class="icon-badge">
+          <svg viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 5H20L14 13V19L10 17V13L4 5Z" stroke="#c9a84c" stroke-width="1.4" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+        <div class="help-step">Етап 04</div>
+        <h3>Налаштовуємо CRM</h3>
+        <p>Визначаємо етапи воронки, відповідальних і правила передачі контактів, щоб відповіді не залишалися без уваги між аутрічем і продажами.</p>
+        <ul class="help-list">
+          <li>Етапи та визначення у воронці</li>
+          <li>Розподіл відповідей і передача контактів</li>
+          <li>Звітність для команди</li>
+        </ul>
+      </div>
+
+      <div class="help-card">
+        <div class="icon-badge">
+          <svg viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 16a8 8 0 1 1 16 0" stroke="#c9a84c" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M12 16L16 10" stroke="#c9a84c" stroke-width="1.4" stroke-linecap="round"></path>
+            <circle cx="12" cy="16" r="1.4" fill="#c9a84c"></circle>
+          </svg>
+        </div>
+        <div class="help-step">Етап 05</div>
+        <h3>Запускаємо та покращуємо</h3>
+        <p>Запускаємо кампанію, щотижня аналізуємо відповіді й коригуємо повідомлення та добір компаній. За потреби допомагаю найняти й навчити SDR для подальшої роботи.</p>
+        <ul class="help-list">
+          <li>Щотижневий аналіз результатів</li>
+          <li>Постійне уточнення повідомлень</li>
+          <li>Найм і навчання SDR за потреби</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- THE OFFER -->
+<section class="offer-section" id="offer">
+  <div class="container">
+    <div class="section-label">Обсяг роботи</div>
+    <h2>Що входить у проєкт.</h2>
+    <p class="section-intro">Формат визначаємо під ваш ICP і поточний етап розвитку компанії.</p>
+
+    <div class="offer-box">
+      <div class="offer-row"><div class="k">Для кого</div><div class="v">Для B2B-компаній, яким потрібен холодний аутріч без попереднього найму повного BD-відділу: від стартапів до зрілих команд, що розвивають воронку продажів.</div></div>
+      <div class="offer-row"><div class="k">Що створюємо</div><div class="v">ICP і список компаній, пропозицію та повідомлення, багатоканальну послідовність, CRM і воронку. За потреби — найм і навчання SDR для подальшого ведення процесу.</div></div>
+      <div class="offer-row"><div class="k">Терміни</div><div class="v">Орієнтовно 4–6 тижнів до запуску та первинного налаштування кампанії. Подальше ведення або передача команді — за домовленістю.</div></div>
+      <div class="offer-row"><div class="k">Вартість</div><div class="v">Визначається після короткої розмови з урахуванням ICP, списку компаній та погодженого обсягу роботи.</div></div>
+    </div>
+
+    <div class="offer-cta">
+      <a href="https://calendar.app.google/8BpJvgW9D6gM1inM9" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Записатися на розмову</a>
+      <p>За 20 хвилин обговоримо ваш поточний аутріч, ICP та відповідність формату вашим потребам.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section class="case-studies-section" id="case-studies">
+  <div class="container">
+    <div class="section-label">Практичний досвід</div>
+    <h2>Досвід у практиці</h2>
+    <div class="case-studies-grid">
+
+      <div class="case-study-card">
+        <div class="case-study-meta">
+          <div class="case-study-meta-left">
+            <div class="case-study-icon">
+              <svg viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 17L9.5 11L13.5 14.5L20 6" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M15 6H20V11" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </div>
+            <span class="case-study-company">DesignRush</span>
+          </div>
+          <span class="case-study-period">2019–2022</span>
+        </div>
+        <h3>Розвиток технологічного B2B-каталогу від нуля до 14 тисяч агенцій</h3>
+        <div class="case-study-challenge">
+          <div class="case-study-challenge-label">Завдання</div>
+          <p>Стартап із чотирьох людей прагнув створити каталог, де бренди знаходять агенції. На початку не було ні агенцій у каталозі, ні команди для їх пошуку.</p>
+        </div>
+        <div class="case-study-result">
+          <div class="case-study-result-label">Результат</div>
+          <p>Створив команду з нуля до 30 людей і організував масштабні кампанії. За три роки каталог зріс до 14 000 агенцій, а компанія — до понад 100 працівників. Це результати спільної роботи компанії.</p>
+        </div>
+      </div>
+
+      <div class="case-study-card">
+        <div class="case-study-meta">
+          <div class="case-study-meta-left">
+            <div class="case-study-icon">
+              <svg viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="9" stroke="#c9a84c" stroke-width="1.4"></circle>
+                <path d="M3 12H21M12 3C14.5 5.5 15.7 8.5 15.7 12C15.7 15.5 14.5 18.5 12 21C9.5 18.5 8.3 15.5 8.3 12C8.3 8.5 9.5 5.5 12 3Z" stroke="#c9a84c" stroke-width="1.2"></path>
+              </svg>
+            </div>
+            <span class="case-study-company">Vision Business Development</span>
+          </div>
+          <span class="case-study-period">2023–2026</span>
+        </div>
+        <h3>30% відповідей у міжнародних аутріч-кампаніях</h3>
+        <div class="case-study-challenge">
+          <div class="case-study-challenge-label">Завдання</div>
+          <p>Європейські технологічні компанії потребували зрозумілого шляху до інвесторів GCC. Культурні та ринкові відмінності ускладнювали прямі звернення.</p>
+        </div>
+        <div class="case-study-result">
+          <div class="case-study-result-label">Результат</div>
+          <p>Розробляв і проводив аутріч-кампанії з часткою відповідей 30% та працював над пошуком інвестиційних партнерств. Це історичний результат окремих кампаній, а не гарантія для нового проєкту.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="achievements-section">
+  <div class="container">
+    <div class="section-label">У цифрах</div>
+    <h2>Результати в цифрах</h2>
+    <p class="section-intro">Досвід побудови аутрічу DesignRush і міжнародного розвитку бізнесу для європейських компаній та партнерів GCC.</p>
+    <div class="achievements-grid">
+      <div class="achievement-card">
+        <div class="achievement-num">0 → 14 тис.</div>
+        <div class="achievement-desc">Агенцій у B2B-каталозі, який починався з порожньої бази</div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-num">4→100+</div>
+        <div class="achievement-desc">Зростання команди компанії паралельно з розвитком аутрічу</div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-num">0→30</div>
+        <div class="achievement-desc">Міжнародна аутріч-команда, створена й навчена з нуля</div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-num">30%</div>
+        <div class="achievement-desc">Частка відповідей в окремих аутріч-кампаніях; майбутні результати залежать від контексту</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="testimonials">
+  <div class="container">
+    <div class="section-label">Рекомендації</div>
+    <h2>Що кажуть колеги</h2>
+    <p class="bb-language-note">Відгуки перекладено з англійської. Оригінали — за посиланнями у LinkedIn.</p><div class="testimonials-grid">
+
+      <div class="testimonial-card">
+        <p class="testimonial-quote">Богдан очолював розвиток бізнесу з високим рівнем відповідальності та стратегічним баченням. Він керував повним циклом BD і командами SDR, досягнувши 30% відповідей в аутріч-кампаніях. Його системний підхід до побудови й масштабування воронок та наполегливість у складному міжнародному середовищі давали відчутний результат.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-info">
+            <h4>Костянтин Грідін</h4>
+            <p>Засновник і CEO, Vision Business Development</p>
+          </div>
+        </div>
+        <a href="https://www.linkedin.com/in/konstantin-gridin/" target="_blank" class="testimonial-link">Оригінал у LinkedIn</a>
+      </div>
+
+      <div class="testimonial-card">
+        <p class="testimonial-quote">Богдан — чудовий керівник, який уміє розв’язувати проблеми та працювати з людьми. Він успішно керував командою з 30 людей, поєднуючи емоційний інтелект і високі стандарти. Допоміг нам вирости від 4 до понад 100 працівників. Чесний, працьовитий і наполегливий у пошуку рішень. Упевнено рекомендую його для керування операційною роботою.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-info">
+            <h4>Gianluca Ferruggia</h4>
+            <p>Зовнішній CMO та CRO, колишній генеральний менеджер DesignRush</p>
+          </div>
+        </div>
+        <a href="https://www.linkedin.com/in/gianluca-ferruggia-a01a276b/" target="_blank" class="testimonial-link">Оригінал у LinkedIn</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="tools-section">
+  <div class="container">
+    <div class="section-label">Інструменти</div>
+    <h2>Інструменти для роботи</h2>
+    <div class="tools-wrap">
+      <span class="tool-tag">Apollo</span>
+      <span class="tool-tag">Dripify</span>
+      <span class="tool-tag">Woodpecker</span>
+      <span class="tool-tag">SalesHandy</span>
+      <span class="tool-tag">ClickUp</span>
+      <span class="tool-tag">LinkedIn Sales Navigator</span>
+      <span class="tool-tag">CRM-системи</span>
+      <span class="tool-tag">Керування даними</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="section-label">Записатися на розмову</div>
+    <h2>Обговорімо ваш проєкт</h2>
+    <div class="contact-container">
+
+      <div class="contact-info">
+        <h3>Вартість після визначення обсягу</h3>
+        <p class="contact-text">
+          Після короткої розмови визначимо обсяг роботи відповідно до ICP і поточного стану аутрічу. Розкажіть про вашу компанію та процес пошуку клієнтів.
+        </p>
+        <div class="contact-details">
+          <div class="contact-detail-row">
+            <div class="contact-detail-icon">in</div>
+            <div class="contact-detail-content">
+              <div class="contact-detail-label">LinkedIn</div>
+              <div class="contact-detail-value">
+                <a href="https://www.linkedin.com/in/bohdan007/" target="_blank">linkedin.com/in/bohdan007</a>
+              </div>
+            </div>
+          </div>
+          </div>
+        <p class="contact-note">За 20 хвилин обговоримо ваш поточний аутріч, ICP та відповідність формату вашим потребам.</p>
+      </div>
+
+      <div class="contact-form">
+        <h3>Записатися на розмову</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Ваше ім’я</label>
+            <input type="text" id="name" name="name" placeholder="Ваше ім’я" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Робоча електронна пошта</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required>
+          </div>
+          <div class="form-group">
+            <label for="companyType">Галузь / тип компанії</label>
+            <select id="companyType" name="companyType" required>
+              <option value="">Оберіть варіант</option>
+              <option value="tech">Технології / SaaS</option>
+              <option value="services">Професійні / консалтингові послуги</option>
+              <option value="manufacturing">Виробництво / промисловість</option>
+              <option value="startup">Стартап на ранньому етапі</option>
+              <option value="other">Інше</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Поточний стан аутрічу</label>
+            <textarea id="message" name="message" placeholder="Ще не запускали / кампанія зупинилася / потрібна команда…" required></textarea>
+          </div>
+          <button type="submit" class="form-submit">Надіслати запит</button>
+          <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 Богдан Бейсюк</span>
+  <span>Холодний аутріч · Для компаній · <a href="/uk/privacy/" style="color:#e8c97a">Конфіденційність</a></span>
+</footer>
+
+<script>
+  
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      if (href !== '#' && document.querySelector(href)) {
+        e.preventDefault();
+        document.querySelector(href).scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
+  document.getElementById('contactForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const form = this;
+    const submitBtn = form.querySelector('.form-submit');
+    const messageDiv = document.getElementById('formMessage');
+
+    const formData = {
+      name: document.getElementById('name').value,
+      email: document.getElementById('email').value,
+      companyType: document.getElementById('companyType').value,
+      message: document.getElementById('message').value,
+      language: 'uk', source_page: window.location.pathname, timestamp: new Date().toLocaleString('en-US', { timeZone: 'UTC' })
+    };
+
+    try {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Надсилання…';
+
+      const response = await fetch('https://formspree.io/f/xdayryvw', {
+        method: 'POST',
+        headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData)
+      });
+
+      const result = await response.json().catch(() => null);
+      if (response.ok && result && result.ok === true) {
+        window.bbTrack('generate_lead', {form_name: 'cold_outbound_contact', lead_type: 'consultation'});
+        messageDiv.textContent = 'Дякую! Запит отримано. Я напишу вам, щоб погодити час розмови.';
+        messageDiv.classList.remove('error');
+        messageDiv.classList.add('success');
+        form.reset();
+      } else {
+        throw new Error('Form submission failed');
+      }
+    } catch (error) {
+      messageDiv.textContent = 'Не вдалося надіслати. Напишіть на b.beysuk@gmail.com';
+      messageDiv.classList.remove('success');
+      messageDiv.classList.add('error');
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Надіслати запит';
+    }
+  });
+</script>
+<script src="/assets/whitepaper-popup-uk.js" defer></script>
+</body>
+</html>

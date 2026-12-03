@@ -1,0 +1,1885 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<!-- OpenAI Pixel -->
+<script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"CbDkZ9nC1JSRtpzULSedus",debug:true});</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Допомагаю B2B-компаніям знаходити клієнтів на міжнародних ринках: холодний аутріч, CRM, стратегія, дослідження ринків і розвиток команд.">
+<meta name="author" content="Богдан Бейсюк">
+<meta property="og:title" content="Богдан Бейсюк — консультант із розвитку B2B-бізнесу">
+<meta property="og:description" content="Допомагаю B2B-компаніям знаходити клієнтів на міжнародних ринках: холодний аутріч, CRM, стратегія, дослідження ринків і розвиток команд.">
+<meta property="og:type" content="website">
+<title>Богдан Бейсюк — консультант із розвитку B2B-бізнесу</title>
+<meta property="og:url" content="https://bohdanbeisiuk.com/uk/">
+<meta property="og:image" content="https://bohdanbeisiuk.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://bohdanbeisiuk.com/og.png">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<!-- Google tag (gtag.js) -->
+
+<script>
+  
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&amp;family=DM+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0d1f3c;
+    --navy-mid: #1a3558;
+    --navy-light: #162d52;
+    --gold: #c9a84c;
+    --gold-light: #e8c97a;
+    --cream: #162d52;
+    --warm-white: #0d1f3c;
+    --text: #ffffff;
+    --muted: #a8b8cc;
+    --card-bg: #1a3558;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--warm-white);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ── NAVBAR ── */
+  nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 70px;
+    background: rgba(13, 31, 60, 0.95);
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+  }
+
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    letter-spacing: 0.5px;
+  }
+
+  .nav-links a:hover {
+    color: var(--gold);
+  }
+  .nav-toggle { display:none; background:transparent; border:1px solid rgba(201,168,76,.5); color:#fff; border-radius:4px; padding:8px 11px; font:600 13px 'DM Sans',sans-serif; }
+  .service-link { display:inline-block; margin-top:18px; color:var(--gold-light); text-decoration:none; font-weight:600; }
+  .audit-strip { background:#13294a; border-top:1px solid rgba(201,168,76,.2); border-bottom:1px solid rgba(201,168,76,.2); }
+  .audit-inner { display:grid; grid-template-columns:1fr auto; gap:40px; align-items:center; }
+  .audit-inner p { color:var(--muted); max-width:760px; line-height:1.75; }
+  .blog-all { margin-top:36px; }
+  .blog-grid .blog-card:nth-child(n+4) { display:none; }
+  footer a { color:var(--gold-light); text-decoration:none; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background: #0d1f3c;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    overflow: hidden;
+    padding-top: 70px;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -200px; right: -200px;
+    width: 700px; height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -100px; left: -100px;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,168,76,0.05) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 60px 60px 80px;
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateX(-40px);
+    animation: slideIn 0.9s ease forwards 0.2s;
+  }
+
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+
+  .hero-tag::before {
+    content: '';
+    width: 32px; height: 1px;
+    background: var(--gold);
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 4.7vw, 62px);
+    font-weight: 900;
+    color: #ffffff;
+    line-height: 1;
+    letter-spacing: -1.5px;
+    margin-bottom: 18px;
+    white-space: nowrap;
+  }
+
+  h1 span {
+    color: var(--gold);
+    display: inline;
+    margin-left: 0.16em;
+  }
+
+  .hero-subtitle {
+    font-size: 14px;
+    color: rgba(255,255,255,0.76);
+    font-weight: 500;
+    letter-spacing: 0.45px;
+    margin-bottom: 36px;
+  }
+
+  .hero-summary {
+    font-size: 15.5px;
+    color: rgba(255,255,255,0.78);
+    line-height: 1.75;
+    max-width: 500px;
+    margin-bottom: 48px;
+    font-weight: 300;
+  }
+
+  .hero-summary strong {
+    color: var(--gold-light);
+    font-weight: 500;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 28px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    border: none;
+  }
+
+  .btn-gold {
+    background: var(--gold);
+    color: #ffffff;
+  }
+
+  .btn-gold:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(201,168,76,0.35);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: rgba(255,255,255,0.8);
+    border: 1.5px solid rgba(255,255,255,0.25);
+  }
+
+  .btn-outline:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+    transform: translateY(-2px);
+  }
+
+  .hero-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 80px;
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards 0.6s;
+  }
+
+  .hero-photo {
+    width: 420px;
+    height: 540px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, rgba(201,168,76,0.15), rgba(201,168,76,0.05));
+    border: 2px solid rgba(201,168,76,0.3);
+    margin-bottom: 40px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .hero-stats {
+    text-align: center;
+  }
+
+  .stat-block {
+    margin-bottom: 24px;
+  }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 0.5px;
+    margin-top: 6px;
+    max-width: 180px;
+  }
+
+  /* ── SECTIONS ── */
+  section {
+    padding: 140px 0;
+  }
+
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 60px;
+  }
+
+  .section-label {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, rgba(201,168,76,0.4), transparent);
+  }
+
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 60px;
+    line-height: 1.1;
+  }
+
+  h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #ffffff;
+    margin-bottom: 10px;
+  }
+
+  /* ── WHAT I CAN HELP WITH ── */
+  .help-section { background: var(--cream); }
+
+  .help-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 32px;
+  }
+
+  .help-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 8px;
+    padding: 40px;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+
+  .help-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .help-card:hover::before {
+    opacity: 1;
+  }
+
+  .help-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 32px rgba(26,58,82,0.15);
+    border-color: rgba(201,168,76,0.4);
+  }
+
+  .help-icon {
+    display: none;
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+
+  .help-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #ffffff;
+  }
+
+  .help-card p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+
+  .help-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .help-list li {
+    font-size: 13px;
+    color: #ffffff;
+    padding-left: 20px;
+    position: relative;
+  }
+
+  .help-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-weight: 700;
+  }
+
+  /* ── CASE STUDIES ── */
+  .case-studies-section { background: var(--cream); }
+
+  .case-studies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 28px;
+  }
+
+  .case-study-card {
+    background: var(--warm-white);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 6px;
+    padding: 40px;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(26,58,82,0.06);
+  }
+
+  .case-study-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(201,168,76,0.06), transparent);
+    transition: left 0.6s ease;
+    pointer-events: none;
+  }
+
+  .case-study-card:hover::before {
+    left: 100%;
+  }
+
+  .case-study-card:hover {
+    background: rgba(255,255,255,0.04);
+    border-color: rgba(201,168,76,0.4);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(26,58,82,0.12);
+  }
+
+  .case-study-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+  }
+
+  .case-study-company {
+    font-size: 12px;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .case-study-period {
+    font-size: 11px;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 0.5px;
+  }
+
+  .case-study-challenge {
+    margin-bottom: 20px;
+  }
+
+  .case-study-challenge-label {
+    font-size: 11px;
+    color: var(--gold);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+
+  .case-study-challenge p {
+    font-size: 13.5px;
+    color: #ffffff;
+    line-height: 1.6;
+  }
+
+  .case-study-result {
+    background: rgba(201,168,76,0.08);
+    border-left: 3px solid var(--gold);
+    padding: 16px;
+    border-radius: 2px;
+  }
+
+  .case-study-result-label {
+    font-size: 10px;
+    color: var(--gold);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+  }
+
+  .case-study-result p {
+    font-size: 13px;
+    color: #ffffff;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  /* ── EXPERIENCE ── */
+  .experience-section { background: var(--warm-white); }
+
+  .timeline {
+    position: relative;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 8px; bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+  }
+
+  .timeline-item {
+    padding-left: 36px;
+    margin-bottom: 52px;
+    position: relative;
+    transition: all 0.6s ease;
+  }
+
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -4px; top: 8px;
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    background: var(--gold);
+    box-shadow: 0 0 0 3px rgba(201,168,76,0.2);
+  }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 4px;
+    flex-wrap: wrap;
+  }
+
+  .job-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+  }
+
+  .job-dates {
+    font-size: 12px;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    padding-top: 4px;
+  }
+
+  .job-company {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--gold);
+    letter-spacing: 0.5px;
+    margin-bottom: 14px;
+  }
+
+  .job-bullets {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .job-bullets li {
+    font-size: 14px;
+    color: #ffffff;
+    line-height: 1.6;
+    padding-left: 16px;
+    position: relative;
+  }
+
+  .job-bullets li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-size: 11px;
+    top: 2px;
+  }
+
+  /* ── SKILLS ── */
+  .skills-section { background: var(--cream); }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+
+  .skill-card {
+    background: var(--warm-white);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 4px;
+    padding: 32px 28px;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+    box-shadow: 0 2px 8px rgba(26, 58, 82, 0.06);
+  }
+
+  .skill-card:hover {
+    box-shadow: 0 12px 40px rgba(26,58,82,0.12);
+    border-color: var(--gold);
+  }
+
+  .skill-icon {
+    display: none;
+    font-size: 28px;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .skill-card h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #ffffff;
+  }
+
+  .skill-card p {
+    font-size: 13.5px;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.65;
+  }
+
+  /* ── ACHIEVEMENTS ── */
+  .achievements-section {
+    display: none;
+    background: var(--cream);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .achievements-section::before {
+    content: '';
+    position: absolute;
+    top: -300px; right: -300px;
+    width: 800px; height: 800px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 60%);
+  }
+
+  .achievements-section h2 { color: #ffffff; position: relative; z-index: 1; }
+  .achievements-section .section-label { position: relative; z-index: 1; }
+
+  .achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .achievement-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 4px;
+    padding: 36px 28px;
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+
+  .achievement-card:hover {
+    box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+    border-color: var(--gold);
+    transform: translateY(-4px);
+  }
+
+  .achievement-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 900;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 12px;
+  }
+
+  .achievement-desc {
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.6;
+  }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-section { background: var(--warm-white); }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 28px;
+  }
+
+  .testimonial-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 6px;
+    padding: 32px;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+
+  .testimonial-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .testimonial-card:hover::before {
+    opacity: 1;
+  }
+
+  .testimonial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.3);
+    border-color: rgba(201,168,76,0.4);
+  }
+
+  .testimonial-quote {
+    font-size: 15px;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.8;
+    margin-bottom: 24px;
+    font-style: italic;
+    position: relative;
+    padding-left: 20px;
+  }
+
+  .testimonial-quote::before {
+    content: '"';
+    position: absolute;
+    left: 0;
+    top: -10px;
+    font-size: 40px;
+    color: var(--gold);
+    opacity: 0.3;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid rgba(201,168,76,0.2);
+    padding-top: 16px;
+  }
+
+  .testimonial-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(201,168,76,0.3), rgba(201,168,76,0.1));
+    border: 1px solid rgba(201,168,76,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  .testimonial-info h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 2px;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .testimonial-info p {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .testimonial-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 12px;
+    font-size: 11px;
+    color: var(--gold);
+    text-decoration: none;
+    transition: color 0.2s ease;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  .testimonial-link:hover {
+    color: var(--gold-light);
+  }
+
+  /* ── TOOLS ── */
+  .tools-section { background: var(--warm-white); }
+
+  .tools-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .tool-tag {
+    padding: 10px 20px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 2px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #ffffff;
+    letter-spacing: 0.3px;
+    transition: all 0.25s ease;
+    cursor: default;
+    box-shadow: 0 1px 3px rgba(26, 58, 82, 0.05);
+  }
+
+  .tool-tag:hover {
+    background: var(--gold);
+    color: #ffffff;
+    border-color: var(--gold);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(201, 168, 76, 0.2);
+  }
+
+  /* ── BLOG ── */
+  .blog-section { background: var(--warm-white); }
+
+  .blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 32px;
+  }
+
+  .blog-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 6px;
+    padding: 32px;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .blog-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.2);
+    border-color: rgba(201,168,76,0.4);
+  }
+
+  .blog-date {
+    font-size: 12px;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .blog-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #ffffff;
+  }
+
+  .blog-card h3 a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .blog-card h3 a:hover {
+    color: var(--gold);
+  }
+
+  .blog-card p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+
+  .read-more {
+    display: inline-block;
+    font-size: 13px;
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+  }
+
+  .read-more:hover {
+    color: var(--gold-light);
+  }
+
+  /* ── CONTACT ── */
+  .contact-section { background: var(--cream); }
+
+  .contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: flex-start;
+  }
+
+  .contact-info h3 {
+    font-size: 24px;
+    margin-bottom: 16px;
+    color: #ffffff;
+  }
+
+  .contact-text {
+    font-size: 15px;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.8;
+    margin-bottom: 36px;
+  }
+
+  .contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 28px;
+  }
+
+  .contact-detail-row {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .contact-detail-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.3);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .contact-detail-content {
+    flex: 1;
+  }
+
+  .contact-detail-label {
+    font-size: 12px;
+    color: var(--gold);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+
+  .contact-detail-value {
+    font-size: 14px;
+    color: #ffffff;
+  }
+
+  .contact-detail-value a {
+    color: var(--gold);
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .contact-detail-value a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  /* ── CONTACT FORM ── */
+  .contact-form {
+    background: var(--warm-white);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 6px;
+    padding: 40px;
+    box-shadow: 0 2px 8px rgba(26, 58, 82, 0.06);
+  }
+
+  .contact-form h3 {
+    font-size: 20px;
+    margin-bottom: 24px;
+    color: #ffffff;
+  }
+
+  .form-group {
+    margin-bottom: 20px;
+  }
+
+  .form-group label {
+    display: block;
+    font-size: 12px;
+    color: var(--gold);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 4px;
+    color: #ffffff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    transition: all 0.2s ease;
+  }
+
+  .form-group input::placeholder,
+  .form-group textarea::placeholder {
+    color: rgba(255,255,255,0.7);
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    outline: none;
+    background: var(--warm-white);
+    border-color: var(--gold);
+    box-shadow: 0 0 0 2px rgba(201,168,76,0.1);
+  }
+
+  .form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+  }
+
+  .form-submit {
+    width: 100%;
+    padding: 14px;
+    background: var(--gold);
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+  }
+
+  .form-submit:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(201,168,76,0.35);
+  }
+
+  .form-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  .form-message {
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    text-align: center;
+    display: none;
+  }
+
+  .form-message.success {
+    background: rgba(15, 110, 86, 0.15);
+    color: #0f6e56;
+    border: 1px solid rgba(15, 110, 86, 0.3);
+    display: block;
+  }
+
+  .form-message.error {
+    background: rgba(169, 45, 45, 0.15);
+    color: #a92d2d;
+    border: 1px solid rgba(169, 45, 45, 0.3);
+    display: block;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--warm-white);
+    border-top: 1px solid rgba(201,168,76,0.2);
+    padding: 28px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  footer span {
+    font-size: 12px;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 0.5px;
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes slideIn {
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes fadeIn {
+    to { opacity: 1; }
+  }
+
+
+  /* ── GEO / ANSWER-FIRST CONTENT ── */
+  .facts-section, .decision-section, .market-entry-section, .faq-section { background: var(--warm-white); }
+  .facts-section { padding: 80px 0; border-top: 1px solid rgba(201,168,76,.15); border-bottom: 1px solid rgba(201,168,76,.15); }
+  .facts-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .fact-card { padding: 24px; background: rgba(255,255,255,.04); border: 1px solid rgba(201,168,76,.2); border-radius: 6px; }
+  .fact-card dt { color: var(--gold); font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+  .fact-card dd { color: #fff; font-size: 16px; line-height: 1.65; margin: 0; }
+  .answer-block { max-width: 840px; padding: 28px 32px; background: rgba(201,168,76,.08); border-left: 3px solid var(--gold); border-radius: 4px; color: rgba(255,255,255,.85); font-size: 16px; line-height: 1.75; margin-bottom: 44px; }
+  .comparison-wrap { overflow-x: auto; border: 1px solid rgba(201,168,76,.22); border-radius: 6px; }
+  .comparison-table { width: 100%; min-width: 720px; border-collapse: collapse; }
+  .comparison-table th, .comparison-table td { text-align: left; padding: 18px 20px; border-bottom: 1px solid rgba(201,168,76,.15); vertical-align: top; font-size: 14px; line-height: 1.55; }
+  .comparison-table th { color: var(--gold); background: rgba(201,168,76,.08); font-size: 12px; text-transform: uppercase; letter-spacing: .7px; }
+  .comparison-table td { color: rgba(255,255,255,.78); }
+  .comparison-table tr:last-child td { border-bottom: 0; }
+  .scope-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .scope-card { padding: 28px; background: rgba(255,255,255,.04); border: 1px solid rgba(201,168,76,.2); border-radius: 6px; }
+  .scope-card h3 { color: var(--gold); margin-bottom: 12px; }
+  .scope-card p, .scope-card li { color: rgba(255,255,255,.72); font-size: 14px; line-height: 1.7; }
+  .scope-card ul { padding-left: 20px; }
+  .faq-list { max-width: 880px; display: grid; gap: 16px; }
+  .faq-item { background: rgba(255,255,255,.04); border: 1px solid rgba(201,168,76,.2); border-radius: 6px; padding: 26px 28px; }
+  .faq-item h3 { color: var(--gold-light); font-size: 18px; margin-bottom: 10px; }
+  .faq-item p { color: rgba(255,255,255,.75); font-size: 14px; line-height: 1.75; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    nav { padding: 0 30px; }
+    .nav-toggle { display:block; }
+    .nav-links { display:none; position:absolute; top:70px; left:0; right:0; padding:22px 30px; background:#0d1f3c; border-bottom:1px solid rgba(201,168,76,.25); flex-direction:column; gap:18px; }
+    .nav-links.open { display:flex; }
+    .audit-inner { grid-template-columns:1fr; }
+    .hero { grid-template-columns: 1fr; padding-top: 70px; }
+    .hero-left { padding: 60px 40px 40px; }
+    .hero-right { padding: 0 40px 60px; }
+    .container { padding: 0 30px; }
+    .contact-container { grid-template-columns: 1fr; gap: 40px; }
+    .facts-grid, .scope-grid { grid-template-columns: 1fr; }
+    footer { flex-direction: column; gap: 8px; text-align: center; }
+  }
+  @media (max-width: 460px) {
+    h1 { font-size: clamp(31px, 10vw, 40px); letter-spacing: -1px; }
+    h1 span { margin-left: 0.1em; }
+  }
+</style>
+<link rel="stylesheet" href="/assets/mobile.css">
+<script src="/assets/mobile.js" defer></script>
+<link rel="canonical" href="https://bohdanbeisiuk.com/uk/"><link rel="alternate" hreflang="en" href="https://bohdanbeisiuk.com/"><link rel="alternate" hreflang="uk" href="https://bohdanbeisiuk.com/uk/"><link rel="alternate" hreflang="x-default" href="https://bohdanbeisiuk.com/"><meta property="og:locale" content="uk_UA"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfilePage", "@id": "https://bohdanbeisiuk.com/uk/#webpage", "url": "https://bohdanbeisiuk.com/uk/", "name": "Богдан Бейсюк — консультант із розвитку B2B-бізнесу", "description": "Допомагаю B2B-компаніям знаходити клієнтів на міжнародних ринках: холодний аутріч, CRM, стратегія, дослідження ринків і розвиток команд.", "inLanguage": "uk", "dateModified": "2026-11-24", "about": {"@id": "https://bohdanbeisiuk.com/#person"}, "mainEntity": {"@id": "https://bohdanbeisiuk.com/#person"}}, {"@type": "Person", "@id": "https://bohdanbeisiuk.com/#person", "name": "Богдан Бейсюк", "alternateName": "Bohdan Beisiuk", "url": "https://bohdanbeisiuk.com/uk/", "sameAs": ["https://www.linkedin.com/in/bohdan007/"]}, {"@type": "FAQPage", "@id": "https://bohdanbeisiuk.com/uk/#faq", "inLanguage": "uk", "mainEntity": [{"@type": "Question", "name": "Хто такий Богдан Бейсюк?", "acceptedAnswer": {"@type": "Answer", "text": "Богдан Бейсюк — консультант із розвитку B2B-бізнесу. Спеціалізується на холодному аутрічі, дослідженні ринків, воронках продажів і розвитку команд. Має досвід роботи зі стартапами, міжнародними консалтинговими компаніями та глобальними організаціями."}}, {"@type": "Question", "name": "З чим Богдан Бейсюк допомагає B2B-компаніям?", "acceptedAnswer": {"@type": "Answer", "text": "Допомагаю визначити ICP, сформувати списки компаній, покращити позиціювання та повідомлення, запустити послідовності email- і LinkedIn-звернень, налаштувати CRM, повторні контакти й роботу команди."}}, {"@type": "Question", "name": "Що входить у побудову холодного аутрічу?", "acceptedAnswer": {"@type": "Answer", "text": "Визначення ICP, добір компаній, дослідження контактів, розробка пропозиції та повідомлень, багатоканальні послідовності, етапи CRM, опрацювання відповідей, підтримка запуску й щотижнева оптимізація."}}, {"@type": "Question", "name": "Кому підходить послуга холодного аутрічу?", "acceptedAnswer": {"@type": "Answer", "text": "B2B SaaS, компаніям професійних послуг та іншим бізнесам, яким потрібен системний пошук клієнтів без попереднього створення повного внутрішнього відділу розвитку бізнесу."}}, {"@type": "Question", "name": "Скільки часу потрібно для побудови системи B2B-аутрічу?", "acceptedAnswer": {"@type": "Answer", "text": "Дослідження, налаштування та запуск зазвичай займають орієнтовно 4–6 тижнів. Строк залежить від складності ICP, доступності даних, сегментів ринку та наявної CRM."}}, {"@type": "Question", "name": "Богдан розробляє стратегію чи також запускає кампанії?", "acceptedAnswer": {"@type": "Answer", "text": "Можливі обидва формати. Співпраця може охоплювати стратегію та структуру кампаній або також впровадження, CRM, запуск, оптимізацію і, за потреби, найм та навчання SDR."}}, {"@type": "Question", "name": "Де Богдан Бейсюк працює з клієнтами?", "acceptedAnswer": {"@type": "Answer", "text": "Працюю дистанційно з міжнародними B2B-компаніями. Мій досвід охоплює проєкти, пов’язані з Європою, Північною Америкою, Україною та країнами GCC."}}, {"@type": "Question", "name": "Як обговорити аутріч-проєкт із Богданом?", "acceptedAnswer": {"@type": "Answer", "text": "Запишіться на вступну розмову на 20 хвилин. Обговоримо ваш ICP, поточний процес і головне обмеження воронки, щоб визначити обсяг роботи та відповідність формату вашим потребам."}}]}]}</script><link rel="stylesheet" href="/assets/bilingual.css"><script src="/assets/analytics.js"></script></head>
+<body class="bb-home">
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#hero" class="nav-logo">Богдан Бейсюк</a>
+  <div class="bb-language" role="group" aria-label="Мова сайту"><a lang="en" hreflang="en" href="/" aria-label="English">EN</a><a lang="uk" hreflang="uk" href="/uk/" aria-label="Українська" aria-current="page">UA</a></div><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Меню</button>
+  <ul class="nav-links" id="primary-nav">
+    <li><a href="#help">Як я допомагаю</a></li>
+    <li><a href="/uk/cold-outbound/">Аутріч</a></li>
+    <li><a href="#case-studies">Кейси</a></li>
+    <li><a href="#testimonials">Відгуки</a></li>
+    <li><a href="/uk/blog/">Блог</a></li>
+    <li><a href="#contact">Контакти</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-left">
+    <div class="hero-tag">Розвиток бізнесу · Стратегія · Аутріч</div>
+    <h1>Богдан<span>Бейсюк</span></h1>
+    <p class="hero-subtitle">Будую системний B2B-аутріч для міжнародних компаній</p>
+    <p class="hero-summary entity-definition">
+      <strong>Богдан Бейсюк — консультант із розвитку бізнесу,</strong> який допомагає SaaS-компаніям і постачальникам професійних послуг побудувати системний пошук клієнтів. Напрями роботи: профіль ідеального клієнта (ICP), повідомлення, послідовності звернень у різних каналах, CRM і розвиток команди.
+      <br><br>
+      Раніше створив і очолював міжнародну аутріч-команду з 30 людей, яка підтримувала зростання B2B-каталогу від нуля до 14 000 агенцій.
+    </p>
+    <div class="hero-cta">
+      <a href="https://calendar.app.google/8BpJvgW9D6gM1inM9" target="_blank" rel="noopener" class="btn btn-gold" data-track="book_call" data-location="hero">Безкоштовна розмова на 20 хвилин</a>
+      <a href="#help" class="btn btn-outline">Як я допомагаю</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-photo">
+      <img src="/photo.jpg" alt="Богдан Бейсюк">
+    </div>
+  </div>
+</section>
+
+<!-- ENTITY FACTS -->
+<section class="facts-section" aria-labelledby="facts-title">
+  <div class="container">
+    <div class="section-label">Коротко про мене</div>
+    <h2 id="facts-title">Богдан Бейсюк: основні факти</h2>
+    <dl class="facts-grid">
+      <div class="fact-card"><dt>Формат роботи</dt><dd>Україна · Дистанційна робота з міжнародними B2B-компаніями</dd></div>
+      <div class="fact-card"><dt>Основна послуга</dt><dd>Системи холодного аутрічу: ICP, повідомлення, послідовності, CRM і запуск</dd></div>
+      <div class="fact-card"><dt>Керівництво командою</dt><dd>Створив і очолював міжнародну аутріч-команду з 30 людей</dd></div>
+      <div class="fact-card"><dt>Масштаб результату</dt><dd>Долучився до розвитку B2B-каталогу від 0 до 14 000 агенцій</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- WHAT I CAN HELP WITH -->
+<section class="help-section" id="help">
+  <div class="container">
+    <div class="section-label">Послуги</div>
+    <h2>Як я допомагаю</h2>
+    <div class="help-grid">
+
+      <div class="help-card">
+        <h3>B2B-стратегія та аутріч повного циклу</h3>
+        <p>Від визначення ідеального клієнта до запуску кампаній. Допомагаю побудувати процес, який поєднує пошук компаній, звернення та роботу з можливостями продажу.</p>
+        <ul class="help-list">
+          <li>Визначення ICP і точний добір компаній</li>
+          <li>Пропозиція та стратегія повідомлень</li>
+          <li>Пошук клієнтів у кількох каналах</li>
+          <li>Налаштування CRM і керування воронкою продажів</li>
+          <li>Покращення конверсії та повторні звернення</li>
+        </ul>
+        <a class="service-link" href="/uk/cold-outbound/" data-track="service_page">Докладніше про холодний аутріч</a>
+      </div>
+
+      <div class="help-card">
+        <h3>Дослідження та вихід на ринок України</h3>
+        <p>Дослідження для компаній, які оцінюють український ринок або планують вихід на нього. Знання місцевого контексту й мережа професійних контактів.</p>
+        <ul class="help-list">
+          <li>Огляд ринку та регуляторного середовища</li>
+          <li>Аналіз конкурентів і галузі</li>
+          <li>Пошук B2B-контактів відповідно до вашого ICP</li>
+          <li>Дослідження інвестиційних можливостей</li>
+        </ul>
+        <a class="service-link" href="/uk/services/ukraine-market-entry/" data-track="service_page">Докладніше про вихід на ринок</a>
+      </div>
+
+      <div class="help-card">
+        <h3>Менторство в BD та розвиток лідерства</h3>
+        <p>Індивідуальна робота з фахівцями з розвитку бізнесу, які прагнуть стати керівниками. Практичний досвід понад восьми років роботи.</p>
+        <ul class="help-list">
+          <li>Кар’єрна стратегія та планування</li>
+          <li>Практики розвитку бізнесу</li>
+          <li>Лідерство та керування командою</li>
+          <li>Особиста продуктивність</li>
+        </ul>
+        <a class="service-link" href="/uk/services/bd-mentoring/" data-track="service_page">Докладніше про менторство</a>
+      </div>
+
+      <div class="help-card">
+        <h3>Стратегічні консультації та тимчасове керівництво</h3>
+        <p>Досвідчений керівник BD на частину часу або на період змін. Допоможу створити функцію розвитку бізнесу з нуля.</p>
+        <ul class="help-list">
+          <li>Керівник BD / аутрічу на частину часу</li>
+          <li>Побудова функції BD з нуля</li>
+          <li>Найм і керування результативністю команди</li>
+          <li>Процеси, робочі інструкції та KPI</li>
+        </ul>
+        <a class="service-link" href="/uk/services/fractional-head-of-bd/" data-track="service_page">Докладніше про керівництво BD</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ENTRY OFFER -->
+<section class="audit-strip">
+  <div class="container audit-inner">
+    <div><div class="section-label">З чого почати</div><h2>Не знаєте, що виправити першим? Почніть з аудиту аутрічу.</h2><p>Перевіримо добір компаній, дані контактів, доставлення листів, повідомлення, послідовності, передачу в CRM і вимірювання результатів. Перш ніж купувати нові інструменти чи розширювати команду, отримайте діагностику та пріоритетні кроки.</p></div>
+    <a href="/uk/outbound-audit/" class="btn btn-gold" data-track="service_page">Докладніше про аудит аутрічу</a>
+  </div>
+</section>
+
+<!-- ENGAGEMENT CLARITY -->
+<section class="market-entry-section" aria-labelledby="engagement-title">
+  <div class="container">
+    <div class="section-label">Формати співпраці</div>
+    <h2 id="engagement-title">Що я допомагаю побудувати компаніям</h2>
+    <p class="answer-block">Працюю з B2B-компаніями, яким потрібна цілісна система продажів і розвитку бізнесу. Співпраця може охоплювати лише стратегію або також впровадження, налаштування CRM, запуск кампаній, оптимізацію та передачу процесів команді.</p>
+    <div class="scope-grid">
+      <article class="scope-card">
+        <h3>Побудова системи холодного аутрічу</h3>
+        <p>Для B2B SaaS, постачальників професійних послуг і міжнародних компаній, яким потрібен системний пошук потенційних клієнтів без попереднього найму повного відділу BD.</p>
+        <ul><li>ICP і критерії добору компаній</li><li>Дослідження контактів і перевірка даних</li><li>Пропозиція, повідомлення та багатоканальні послідовності</li><li>Етапи CRM, розподіл відповідей і звітність</li><li>Орієнтовний термін побудови: 4–6 тижнів</li></ul>
+        <p><a href="/uk/cold-outbound/" class="read-more">Повний опис послуги холодного аутрічу</a></p>
+      </article>
+      <article class="scope-card">
+        <h3>Дослідження та вихід на ринок України</h3>
+        <p>Для міжнародних компаній, які оцінюють попит, конкурентів, партнерів, інвестиційні можливості та шлях виходу на український ринок.</p>
+        <ul><li>Огляд ринку та регуляторного середовища</li><li>Аналіз конкурентів і галузі</li><li>Пошук потенційних B2B-клієнтів за ICP</li><li>Пошук і первинна перевірка місцевих партнерів</li><li>Висновки дослідження та рекомендовані дії</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- OUTBOUND MODEL COMPARISON -->
+<section class="decision-section" aria-labelledby="comparison-title">
+  <div class="container">
+    <div class="section-label">Як обрати формат</div>
+    <h2 id="comparison-title">Засновник, SDR, агенція чи зовнішній керівник BD?</h2>
+    <p class="answer-block">Формат залежить від того, чи перевіряєте ви пропозицію, чи вже маєте відтворюваний процес, чи потребуєте додаткових ресурсів для кампаній або досвідченого керівника для побудови відділу.</p>
+    <div class="comparison-wrap">
+      <table class="comparison-table">
+        <thead><tr><th>Модель</th><th>Кому підходить</th><th>Основне обмеження</th><th>З чого почати</th></tr></thead>
+        <tbody>
+          <tr><td>Аутріч силами засновника</td><td>Початкова перевірка пропозиції та ринку</td><td>Обмежений час і нерегулярність роботи</td><td>Перевірити один ICP, пропозицію та повідомлення</td></tr>
+          <tr><td>Власний SDR</td><td>Компанії з перевіреним, відтворюваним процесом</td><td>Потрібні навчання, керування та контроль якості</td><td>Описати процес перед наймом</td></tr>
+          <tr><td>Аутріч-агенція</td><td>Компанії, яким швидко потрібні ресурси для кампаній</td><td>Може бракувати знання продукту та внутрішнього контексту</td><td>Визначити ICP, відповідальних і критерії кваліфікації</td></tr>
+          <tr><td>Керівник BD на частину часу</td><td>Компанії з невизначеною або розрізненою системою</td><td>Потрібен доступ до керівництва й даних про продажі</td><td>Провести аудит і побудувати функцію в цілому</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section class="case-studies-section" id="case-studies">
+  <div class="container">
+    <div class="section-label">Практичний досвід</div>
+    <h2>Кейси</h2>
+    <div class="case-studies-grid">
+      
+      <div class="case-study-card">
+        <div class="case-study-meta">
+          <span class="case-study-company">DesignRush</span>
+          <span class="case-study-period">2019–2022</span>
+        </div>
+        <h3>Розвиток B2B-каталогу від нуля до 14 тисяч агенцій</h3>
+        <div class="case-study-challenge">
+          <div class="case-study-challenge-label">Завдання</div>
+          <p>Стартап із чотирьох людей прагнув створити B2B-каталог, у якому бренди знаходять агенції. На початку каталог був порожнім, а команди для його наповнення не було.</p>
+        </div>
+        <div class="case-study-result">
+          <div class="case-study-result-label">Результат</div>
+          <p>Створив аутріч-команду з нуля до 30 людей і організував масштабні кампанії пошуку агенцій. За три роки каталог зріс до 14 000 агенцій, а компанія — до понад 100 працівників. Це спільні результати компанії, до яких долучилася команда аутрічу.</p>
+        </div>
+        <a class="service-link" href="/uk/case-studies/designrush/">Переглянути повний кейс</a>
+      </div>
+
+      <div class="case-study-card">
+        <div class="case-study-meta">
+          <span class="case-study-company">Vision Business Development</span>
+          <span class="case-study-period">2023 — квітень 2026</span>
+        </div>
+        <h3>Зв’язки між європейським бізнесом та інвесторами GCC</h3>
+        <div class="case-study-challenge">
+          <div class="case-study-challenge-label">Завдання</div>
+          <p>Європейським технологічним компаніям бракувало зрозумілого шляху до інвесторів країн Перської затоки. Культурні та ринкові відмінності ускладнювали прямі звернення.</p>
+        </div>
+        <div class="case-study-result">
+          <div class="case-study-result-label">Результат</div>
+          <p>Розробляв стратегію міжнародного розвитку бізнесу, шукав інвестиційні партнерства та допомагав встановлювати зв’язки між європейськими компаніями й партнерами GCC, використовуючи досвід роботи в Європі та Абу-Дабі.</p>
+        </div>
+      </div>
+
+      <div class="case-study-card">
+        <div class="case-study-meta">
+          <span class="case-study-company">Thomson Reuters</span>
+          <span class="case-study-period">2016–2017</span>
+        </div>
+        <h3>Дослідження східних ринків та розробка інструментів</h3>
+        <div class="case-study-challenge">
+          <div class="case-study-challenge-label">Завдання</div>
+          <p>Thomson Reuters потребувала аналізу складних корпоративних зв’язків на східних ринках та інструменту для ефективної роботи з даними різних регіонів.</p>
+        </div>
+        <div class="case-study-result">
+          <div class="case-study-result-label">Результат</div>
+          <p>Аналізував корпоративні структури на Кіпрі, у Китаї, Індії та Малайзії. Керував розробкою Thomson Reuters Translation Tool, навчав і координував міжнародні команди.</p>
+        </div>
+      </div>
+
+      <div class="case-study-card">
+        <div class="case-study-meta">
+          <span class="case-study-company">Малі та середні компанії Європи й США</span>
+          <span class="case-study-period">2024–2026</span>
+        </div>
+        <h3>Стратегія виходу на ринок України</h3>
+        <div class="case-study-challenge">
+          <div class="case-study-challenge-label">Завдання</div>
+          <p>Компанії з Європи та США оцінювали можливості відбудови України, але потребували знань ринку, місцевих партнерів і плану входу. Серед питань були регуляторні вимоги, перевірка партнерів і невизначеність строків.</p>
+        </div>
+        <div class="case-study-result">
+          <div class="case-study-result-label">Результат</div>
+          <p>Розробляв стратегії виходу на ринок, визначав і перевіряв місцевих партнерів та допомагав орієнтуватися в регуляторних вимогах. </p>
+        </div>
+      </div>
+
+    </div>
+    <p class="blog-all"><a href="/uk/blog/" class="btn btn-outline">Усі статті</a></p>
+  </div>
+</section>
+
+<!-- FREE PLAYBOOK -->
+<section id="free-playbook" style="background:#142c4d;padding:64px 0;border-top:1px solid #344866;border-bottom:1px solid #344866">
+  <div class="container">
+    <div class="section-label">Безкоштовний посібник англійською</div>
+    <h2>Знайдіть слабкі місця вашого аутрічу.</h2>
+    <p style="max-width:760px;color:#d4deea;font-size:19px;line-height:1.75;margin:20px 0 26px">Практичний посібник англійською на 10 сторінок: 15 запитань для самооцінки, шаблон ICP, приклади листів і план покращень на 30 днів для B2B-агенцій та сервісних компаній.</p>
+    <a class="btn btn-gold" href="/uk/resources/outbound-readiness/">Отримати безкоштовний посібник</a>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="blog-section" id="blog">
+  <div class="container">
+    <div class="section-label">Матеріали</div>
+    <h2>Останні статті</h2>
+    <p class="bb-language-note">Повні тексти статей наразі англійською.</p><div class="blog-grid">
+<div class="blog-card"><div class="blog-date">21 листопада 2026</div><h3><a href="/blog-post-15.html" hreflang="en" title="Повний текст англійською">Інструменти холодного аутрічу: як обрати набір для B2B-команди</a></h3><p>Порівняння шести інструментів: пошук контактів, перевірка даних, збагачення, послідовності та CRM. Практичний набір без зайвих витрат.</p><a href="/blog-post-15.html" class="read-more" hreflang="en">Читати англійською</a></div>
+<div class="blog-card"><div class="blog-date">21 листопада 2026</div><h3><a href="/blog-post-14.html" hreflang="en" title="Повний текст англійською">Аудит доставлення холодних листів у 2026 році: що перевірити до масштабування</a></h3><p>Діагностика проблем доставлення: вимоги Gmail та Outlook, автентифікація, якість контактів і наступні кроки.</p><a href="/blog-post-14.html" class="read-more" hreflang="en">Читати англійською</a></div>
+<div class="blog-card"><div class="blog-date">21 листопада 2026</div><h3><a href="/blog-post-13.html" hreflang="en" title="Повний текст англійською">AI-дослідження потенційних B2B-клієнтів із перевіркою джерел</a></h3><p>Як перевіряти джерела, відокремлювати факти від припущень, уточнювати ролі покупців і погоджувати повідомлення перед надсиланням.</p><a href="/blog-post-13.html" class="read-more" hreflang="en">Читати англійською</a></div>
+      <div class="blog-card">
+        <div class="blog-date">19 жовтня 2026</div>
+        <h3><a href="/blog-post-12.html" hreflang="en" title="Повний текст англійською">Розвиток бізнесу в Європі у 2026 році: менше шуму, якісніша воронка</a></h3>
+        <p>Вісім пріоритетів для B2B-зростання в Європі: точний добір компаній, AI-дослідження, місцевий контекст, партнерства та дисципліна продажів.</p>
+        <a href="/blog-post-12.html" class="read-more" hreflang="en">Читати англійською</a>
+      </div>
+            <div class="blog-card">
+        <div class="blog-date">14 вересня 2026</div>
+        <h3><a href="/blog-post-11.html" hreflang="en" title="Повний текст англійською">B2B-аутріч для професійних послуг: практичний посібник</a></h3>
+        <p>Як консалтингові компанії, агенції та профільні фірми можуть перетворити сигнали компаній, експертизу та послідовну комунікацію на можливості продажу.</p>
+        <a href="/blog-post-11.html" class="read-more" hreflang="en">Читати англійською</a>
+      </div>
+      
+
+      <div class="blog-card">
+        <div class="blog-date">7 вересня 2026</div>
+        <h3><a href="/blog-post-7.html" hreflang="en" title="Повний текст англійською">Як побудувати систему холодного B2B-аутрічу у 2026 році</a></h3>
+        <p>Практичний підхід до поєднання ICP, повідомлень, послідовностей, CRM і вимірювання результатів у єдину систему.</p>
+        <a href="/blog-post-7.html" class="read-more" hreflang="en">Читати англійською</a>
+      </div>
+      <div class="blog-card">
+        <div class="blog-date">20 серпня 2026</div>
+        <h3><a href="/blog-post-10.html" hreflang="en" title="Повний текст англійською">Від аутрічу засновника до відтворюваної системи B2B-продажів</a></h3>
+        <p>Як описати ICP, повідомлення, відповідальність у CRM, найм і контроль якості та передати процес команді.</p>
+        <a href="/blog-post-10.html" class="read-more" hreflang="en">Читати англійською</a>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-date">16 липня 2026</div>
+        <h3><a href="/blog-post-9.html" hreflang="en" title="Повний текст англійською">Чекліст аудиту B2B-аутрічу: знайдіть обмеження до масштабування</a></h3>
+        <p>Перевірте ICP, дані, доставлення листів, повідомлення, послідовності, передачу в CRM і вимірювання воронки.</p>
+        <a href="/blog-post-9.html" class="read-more" hreflang="en">Читати англійською</a>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-date">18 червня 2026</div>
+        <h3><a href="/blog-post-8.html" hreflang="en" title="Повний текст англійською">Чому холодний аутріч дає відповіді, але не цільові зустрічі</a></h3>
+        <p>Як виявити проблеми добору компаній, пропозиції, повідомлень, кваліфікації та повторних звернень.</p>
+        <a href="/blog-post-8.html" class="read-more" hreflang="en">Читати англійською</a>
+      </div>
+
+
+      <div class="blog-card">
+        <div class="blog-date">1 травня 2026</div>
+        <h3><a href="/blog-post-1.html" hreflang="en" title="Повний текст англійською">Як виростити B2B-аутріч-команду від 0 до 30 людей</a></h3>
+        <p>Досвід побудови аутріч-команди з нуля: найм, навчання, процеси та керування.</p>
+        <a href="/blog-post-1.html" class="read-more" hreflang="en">Читати англійською</a>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-date">28 квітня 2026</div>
+        <h3><a href="/blog-post-2.html" hreflang="en" title="Повний текст англійською">30% відповідей: досвід побудови аутріч-кампаній</a></h3>
+        <p>Практики роботи з даними та повідомленнями, які застосовувалися в кампаніях із високою часткою відповідей.</p>
+        <a href="/blog-post-2.html" class="read-more" hreflang="en">Читати англійською</a>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-date">26 квітня 2026</div>
+        <h3><a href="/blog-post-3.html" hreflang="en" title="Повний текст англійською">Побудова воронки BD: повний посібник</a></h3>
+        <p>Покроковий підхід до створення сталої воронки розвитку бізнесу.</p>
+        <a href="/blog-post-3.html" class="read-more" hreflang="en">Читати англійською</a>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-date">24 квітня 2026</div>
+        <h3><a href="/blog-post-4.html" hreflang="en" title="Повний текст англійською">Можливості українського ринку: огляд для інвесторів</a></h3>
+        <p>Галузеві можливості, стимули, регіональний аналіз та оцінка ризиків для міжнародних інвесторів.</p>
+        <a href="/blog-post-4.html" class="read-more" hreflang="en">Читати англійською</a>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-date">23 квітня 2026</div>
+        <h3><a href="/blog-post-6.html" hreflang="en" title="Повний текст англійською">Інвестиції в Україну у 2026 році: можливості та контекст</a></h3>
+        <p>Відновлення економіки, відбудова та питання, які варто оцінити перед виходом на ринок України.</p>
+        <a href="/blog-post-6.html" class="read-more" hreflang="en">Читати англійською</a>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-date">21 квітня 2026</div>
+        <h3><a href="/blog-post-5.html" hreflang="en" title="Повний текст англійською">Вихід на ринок України: план на шість місяців для малого та середнього бізнесу</a></h3>
+        <p>Шлях від дослідження до запуску: покроковий шестимісячний план виходу на ринок.</p>
+        <a href="/blog-post-5.html" class="read-more" hreflang="en">Читати англійською</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="experience-section" id="experience">
+  <div class="container">
+    <div class="section-label">Кар’єрний шлях</div>
+    <h2>Мій професійний досвід</h2>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="job-header">
+          <div class="job-title">Менеджер із розвитку бізнесу</div>
+          <div class="job-dates">Лютий 2023 — квітень 2026</div>
+        </div>
+        <div class="job-company">CFC Big Ideas / Vision Business Development · Київ, Україна та Абу-Дабі, ОАЕ</div>
+        <ul class="job-bullets">
+          <li>Розробляв і впроваджував стратегію розвитку бізнесу в ключових B2B-напрямах</li>
+          <li>Працював над пошуком інвесторів GCC і стратегією виходу на ринки Перської затоки</li>
+          <li>Допомагав встановлювати зв’язки між українськими компаніями та партнерами GCC</li>
+          <li>Керував лідогенерацією, цифровими воронками продажів і підготовкою корпоративних пропозицій</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="job-header">
+          <div class="job-title">Директор / керівник аутрічу</div>
+          <div class="job-dates">Лютий 2021 — липень 2022</div>
+        </div>
+        <div class="job-company">DesignRush — міжнародний B2B-каталог агенцій · США, дистанційно</div>
+        <ul class="job-bullets">
+          <li>Керував міжнародною командою з 30 людей; створив відділ з нуля</li>
+          <li>Долучився до зростання компанії від 4 до понад 100 працівників і каталогу від 0 до 14 000 агенцій</li>
+          <li>Розробляв масштабні email-кампанії та координував роботу між відділами</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="job-header">
+          <div class="job-title">Менеджер аутрічу / керівник команди даних</div>
+          <div class="job-dates">Листопад 2019 — лютий 2021</div>
+        </div>
+        <div class="job-company">DesignRush · США, дистанційно</div>
+        <ul class="job-bullets">
+          <li>Навчав і підтримував нових членів команди, впроваджував робочі практики аутрічу</li>
+          <li>Створював і підтримував бази CRM для розвитку бізнесу</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="job-header">
+          <div class="job-title">Тренер із проєктного менеджменту та аналітик ринку</div>
+          <div class="job-dates">Серпень 2016 — грудень 2017</div>
+        </div>
+        <div class="job-company">Thomson Reuters · Гдиня, Польща</div>
+        <ul class="job-bullets">
+          <li>Проводив навчання з управління проєктами та координував групи тренерів для міжнародних заходів</li>
+          <li>Аналізував корпоративні зв’язки на східних ринках і співпрацював із міжнародними командами</li>
+          <li>Керував розробкою Thomson Reuters Translation Tool</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills-section">
+  <div class="container">
+    <div class="section-label">Експертиза</div>
+    <h2>Основні компетенції</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Розвиток B2B-бізнесу</h3>
+        <p>Побудова та реалізація стратегій зростання: від аналізу ринку до роботи з корпоративними угодами.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Аутріч та email-маркетинг</h3>
+        <p>Розробка й запуск масштабних аутріч-кампаній із вимірюванням результатів у воронці за допомогою Apollo, Woodpecker і SalesHandy.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Керівництво командою</h3>
+        <p>Створення міжнародних команд з нуля, підготовка матеріалів для адаптації та координація роботи в різних часових поясах.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Взаємодія із зацікавленими сторонами</h3>
+        <p>Досвід переговорів із топменеджерами, державними органами, громадськими організаціями та освітніми установами трьома мовами.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Масштабування стартапів</h3>
+        <p>Досвід побудови інфраструктури, команд і процесів для розвитку бізнесу на ранніх етапах.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="achievements-section">
+  <div class="container">
+    <div class="section-label">У цифрах</div>
+    <h2>Основні досягнення</h2>
+    <div class="achievements-grid">
+      <div class="achievement-card">
+        <div class="achievement-num">14,000</div>
+        <div class="achievement-desc">Агенцій додано до B2B-каталогу DesignRush, який починався з нуля</div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-num">4→100+</div>
+        <div class="achievement-desc">Працівників у DesignRush у період моєї роботи керівником аутрічу</div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-num">30+</div>
+        <div class="achievement-desc">Членів міжнародної команди під моїм керівництвом</div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-num">3</div>
+        <div class="achievement-desc">Мови: українська, англійська та польська для ділового спілкування</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="testimonials">
+  <div class="container">
+    <div class="section-label">Рекомендації</div>
+    <h2>Що кажуть колеги</h2>
+    <p class="bb-language-note">Відгуки перекладено з англійської. Оригінали — за посиланнями у LinkedIn.</p><div class="testimonials-grid">
+
+      <div class="testimonial-card">
+        <p class="testimonial-quote">Богдан очолював розвиток бізнесу з високим рівнем відповідальності та стратегічним баченням. Він керував повним циклом BD і командами SDR, досягнувши 30% відповідей в аутріч-кампаніях. Його системний підхід до побудови й масштабування воронок та наполегливість у складному міжнародному середовищі давали відчутний результат.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-info">
+            <h4>Костянтин Грідін</h4>
+            <p>Засновник і CEO, Vision Business Development</p>
+          </div>
+        </div>
+        <a href="https://www.linkedin.com/in/konstantin-gridin/" target="_blank" class="testimonial-link">Оригінал у LinkedIn</a>
+      </div>
+
+      <div class="testimonial-card">
+        <p class="testimonial-quote">Богдан — чудовий керівник, який уміє розв’язувати проблеми та працювати з людьми. Він успішно керував командою з 30 людей, поєднуючи емоційний інтелект і високі стандарти. Допоміг нам вирости від 4 до понад 100 працівників. Чесний, працьовитий і наполегливий у пошуку рішень. Упевнено рекомендую його для керування операційною роботою.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-info">
+            <h4>Gianluca Ferruggia</h4>
+            <p>Зовнішній CMO та CRO, колишній генеральний менеджер DesignRush</p>
+          </div>
+        </div>
+        <a href="https://www.linkedin.com/in/gianluca-ferruggia-a01a276b/" target="_blank" class="testimonial-link">Оригінал у LinkedIn</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="tools-section">
+  <div class="container">
+    <div class="section-label">Інструменти</div>
+    <h2>З чим я працюю</h2>
+    <div class="tools-wrap">
+      <span class="tool-tag">Apollo</span>
+      <span class="tool-tag">Dripify</span>
+      <span class="tool-tag">GetResponse</span>
+      <span class="tool-tag">Woodpecker</span>
+      <span class="tool-tag">SalesHandy</span>
+      <span class="tool-tag">ClickUp</span>
+      <span class="tool-tag">Todoist</span>
+      <span class="tool-tag">Slack</span>
+      <span class="tool-tag">Microsoft Teams</span>
+      <span class="tool-tag">CRM-системи</span>
+      <span class="tool-tag">LinkedIn Sales Navigator</span>
+      <span class="tool-tag">Керування даними</span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="section-label">Прямі відповіді</div>
+    <h2 id="faq-title">Поширені запитання</h2>
+    <div class="faq-list">
+      <article class="faq-item"><h3>Хто такий Богдан Бейсюк?</h3><p>Богдан Бейсюк — консультант із розвитку B2B-бізнесу. Спеціалізується на холодному аутрічі, дослідженні ринків, воронках продажів і розвитку команд. Має досвід роботи зі стартапами, міжнародними консалтинговими компаніями та глобальними організаціями.</p></article>
+      <article class="faq-item"><h3>З чим Богдан Бейсюк допомагає B2B-компаніям?</h3><p>Допомагаю визначити ICP, сформувати списки компаній, покращити позиціювання та повідомлення, запустити послідовності email- і LinkedIn-звернень, налаштувати CRM, повторні контакти й роботу команди.</p></article>
+      <article class="faq-item"><h3>Що входить у побудову холодного аутрічу?</h3><p>Визначення ICP, добір компаній, дослідження контактів, розробка пропозиції та повідомлень, багатоканальні послідовності, етапи CRM, опрацювання відповідей, підтримка запуску й щотижнева оптимізація.</p></article>
+      <article class="faq-item"><h3>Кому підходить послуга холодного аутрічу?</h3><p>B2B SaaS, компаніям професійних послуг та іншим бізнесам, яким потрібен системний пошук клієнтів без попереднього створення повного внутрішнього відділу розвитку бізнесу.</p></article>
+      <article class="faq-item"><h3>Скільки часу потрібно для побудови системи B2B-аутрічу?</h3><p>Дослідження, налаштування та запуск зазвичай займають орієнтовно 4–6 тижнів. Строк залежить від складності ICP, доступності даних, сегментів ринку та наявної CRM.</p></article>
+      <article class="faq-item"><h3>Богдан розробляє стратегію чи також запускає кампанії?</h3><p>Можливі обидва формати. Співпраця може охоплювати стратегію та структуру кампаній або також впровадження, CRM, запуск, оптимізацію і, за потреби, найм та навчання SDR.</p></article>
+      <article class="faq-item"><h3>Де Богдан Бейсюк працює з клієнтами?</h3><p>Працюю дистанційно з міжнародними B2B-компаніями. Мій досвід охоплює проєкти, пов’язані з Європою, Північною Америкою, Україною та країнами GCC.</p></article>
+      <article class="faq-item"><h3>Як обговорити аутріч-проєкт із Богданом?</h3><p>Запишіться на вступну розмову на 20 хвилин. Обговоримо ваш ICP, поточний процес і головне обмеження воронки, щоб визначити обсяг роботи та відповідність формату вашим потребам.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="section-label">Зв’яжімося</div>
+    <h2>Обговорімо співпрацю</h2>
+    <div class="contact-container">
+      
+      <div class="contact-info">
+        <h3>Напишіть мені</h3>
+        <p class="contact-text">
+          Відкритий до консалтингових проєктів, розвитку бізнесу та стратегічних партнерств. Якщо ви масштабуєте B2B-компанію, створюєте аутріч-команду чи виходите на новий ринок — обговорімо ваше завдання.
+        </p>
+        <p><a href="https://calendar.app.google/8BpJvgW9D6gM1inM9" target="_blank" rel="noopener" class="btn btn-gold" data-track="book_call" data-location="contact">Безкоштовна розмова на 20 хвилин</a></p>
+        <div class="contact-details">
+          <div class="contact-detail-row">
+            <div class="contact-detail-icon">in</div>
+            <div class="contact-detail-content">
+              <div class="contact-detail-label">LinkedIn</div>
+              <div class="contact-detail-value">
+                <a href="https://www.linkedin.com/in/bohdan007/" target="_blank">linkedin.com/in/bohdan007</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h3>Короткий запит</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Ваше ім’я</label>
+            <input type="text" id="name" name="name" placeholder="Ваше ім’я" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Електронна пошта</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required>
+          </div>
+          <div class="form-group">
+            <label for="interest">Тема звернення</label>
+            <select id="interest" name="interest" required>
+              <option value="">Оберіть варіант</option>
+              <option value="strategy">Консультація з B2B-стратегії</option>
+              <option value="mentoring">Індивідуальне менторство в BD</option>
+              <option value="market-research">Дослідження українського ринку</option>
+              <option value="advisory">Стратегічні консультації / тимчасове керівництво</option>
+              <option value="other">Інше</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Повідомлення</label>
+            <textarea id="message" name="message" placeholder="Розкажіть про ваше завдання…" required></textarea>
+          </div>
+          <button type="submit" class="form-submit">Надіслати запит</button>
+          <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 Богдан Бейсюк</span>
+  <span>Розвиток бізнесу · B2B-стратегія · Аутріч · <a href="/uk/privacy/">Конфіденційність</a></span>
+</footer>
+
+<script>
+  const navToggle = document.querySelector('.nav-toggle');
+  const navLinks = document.querySelector('.nav-links');
+  navToggle.addEventListener('click', () => { const open = navLinks.classList.toggle('open'); navToggle.setAttribute('aria-expanded', String(open)); });
+  navLinks.addEventListener('click', () => { navLinks.classList.remove('open'); navToggle.setAttribute('aria-expanded','false'); });
+
+  // Smooth scroll navigation
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      if (href !== '#' && document.querySelector(href)) {
+        e.preventDefault();
+        document.querySelector(href).scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
+  // Contact form handling
+  document.getElementById('contactForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    const form = this;
+    const submitBtn = form.querySelector('.form-submit');
+    const messageDiv = document.getElementById('formMessage');
+    
+    const formData = {
+      name: document.getElementById('name').value,
+      email: document.getElementById('email').value,
+      interest: document.getElementById('interest').value,
+      message: document.getElementById('message').value,
+      language: 'uk', source_page: window.location.pathname, timestamp: new Date().toLocaleString('en-US', { timeZone: 'UTC' })
+    };
+
+    try {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Надсилання…';
+
+      // Send to  (free service for collecting form data)
+      const response = await fetch('https://formspree.io/f/xdayryvw', {
+        method: 'POST',
+        headers: {
+          'Accept': 'application/json', 'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData)
+      });
+
+      const result = await response.json().catch(() => null);
+      if (response.ok && result && result.ok === true) {
+        window.bbTrack('generate_lead', {form_name: 'contact', lead_type: 'consultation'});
+        messageDiv.textContent = 'Дякую! Запит отримано. Я зв’яжуся з вами.';
+        messageDiv.classList.remove('error');
+        messageDiv.classList.add('success');
+        form.reset();
+      } else {
+        throw new Error('Form submission failed');
+      }
+    } catch (error) {
+      messageDiv.textContent = 'Не вдалося надіслати. Напишіть на b.beysuk@gmail.com';
+      messageDiv.classList.remove('success');
+      messageDiv.classList.add('error');
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Надіслати запит';
+    }
+  });
+</script>
+<script src="/assets/whitepaper-popup-uk.js" defer></script>
+</body>
+</html>

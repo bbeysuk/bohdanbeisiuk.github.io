@@ -1,0 +1,11 @@
+.bb-language{display:inline-flex;align-items:center;gap:3px;flex-shrink:0;margin:0 14px 0 auto;font:600 14px Arial,sans-serif;letter-spacing:0;line-height:1.2}
+.bb-language a{display:inline-flex!important;align-items:center;justify-content:center;min-height:44px;min-width:40px;padding:8px!important;border:1px solid transparent;border-radius:4px;color:#d6dfeb!important;text-decoration:none;font-size:14px!important}
+.bb-language a[aria-current="page"]{border-color:#c9a84c;color:#e8c97a!important;background:#c9a84c18}
+.bb-language-note{font-size:16px;line-height:1.6;color:#c1cee0;margin:0 0 24px}
+html[lang="uk"] .hero-subtitle{font-size:clamp(18px,1.6vw,23px);line-height:1.5;color:#d6dfeb}
+html[lang="uk"] .hero-tag{font-size:14px;letter-spacing:1.1px}
+html[lang="uk"] .nav-links{gap:22px}
+html[lang="uk"] .nav-links a{font-size:14px}
+html[lang="uk"] .eyebrow{font-size:14px}
+@media(max-width:1100px) and (min-width:901px){body>nav{padding-inline:20px!important}.nav-links{gap:16px!important}.nav-links a{font-size:14px!important}}
+@media(max-width:600px){body>nav{gap:8px!important;padding-inline:12px!important}body>nav .nav-logo,body>nav .logo{font-size:16px!important;max-width:140px;line-height:1.2}.bb-language{margin:0 2px 0 auto;gap:0}.bb-language a{min-width:34px;padding:6px!important}.nav-toggle,.toggle,.bb-menu-toggle{min-width:54px!important;padding-inline:7px!important}html[lang="uk"] .hero-tag{font-size:14px;letter-spacing:.5px}.site-header .bb-language{margin-left:auto}.site-header>nav{width:100%;gap:14px}.site-header>nav a{font-size:14px}.bb-home .hero h1{white-space:nowrap}}
