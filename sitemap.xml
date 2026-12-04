@@ -1,155 +1,155 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  
-  <!-- HOMEPAGE (Contains all main sections) -->
   <url>
     <loc>https://bohdanbeisiuk.com/</loc>
     <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
   </url>
-
-  <!-- HOMEPAGE SECTIONS (Anchor links) -->
-  <url>
-    <loc>https://bohdanbeisiuk.com/#help</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/#case-studies</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/#blog</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/#testimonials</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/#experience</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/#contact</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- BLOG POSTS -->
   <url>
     <loc>https://bohdanbeisiuk.com/blog-post-1.html</loc>
     <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/blog-post-2.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/blog-post-3.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/blog-post-4.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/blog-post-5.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/blog-post-6.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/cold-outbound/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/blog-post-7.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/blog-post-8.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://bohdanbeisiuk.com/blog-post-9.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
   <url>
     <loc>https://bohdanbeisiuk.com/blog-post-10.html</loc>
     <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://bohdanbeisiuk.com/blog-post-11.html</loc>
     <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
-
-  <url><loc>https://bohdanbeisiuk.com/blog/</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://bohdanbeisiuk.com/outbound-audit/</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://bohdanbeisiuk.com/services/ukraine-market-entry/</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://bohdanbeisiuk.com/services/fractional-head-of-bd/</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://bohdanbeisiuk.com/services/bd-mentoring/</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://bohdanbeisiuk.com/case-studies/designrush/</loc><lastmod>2026-11-24</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://bohdanbeisiuk.com/privacy/</loc><lastmod>2026-11-24</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://bohdanbeisiuk.com/blog-post-12.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://bohdanbeisiuk.com/resources/outbound-readiness/</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://bohdanbeisiuk.com/blog-post-14.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://bohdanbeisiuk.com/blog-post-13.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://bohdanbeisiuk.com/blog-post-15.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://bohdanbeisiuk.com/uk/</loc><lastmod>2026-12-03</lastmod></url><url><loc>https://bohdanbeisiuk.com/uk/cold-outbound/</loc><lastmod>2026-12-03</lastmod></url><url><loc>https://bohdanbeisiuk.com/uk/outbound-audit/</loc><lastmod>2026-11-24</lastmod></url><url><loc>https://bohdanbeisiuk.com/uk/services/bd-mentoring/</loc><lastmod>2026-11-24</lastmod></url><url><loc>https://bohdanbeisiuk.com/uk/services/fractional-head-of-bd/</loc><lastmod>2026-11-24</lastmod></url><url><loc>https://bohdanbeisiuk.com/uk/services/ukraine-market-entry/</loc><lastmod>2026-12-03</lastmod></url><url><loc>https://bohdanbeisiuk.com/uk/case-studies/designrush/</loc><lastmod>2026-11-24</lastmod></url><url><loc>https://bohdanbeisiuk.com/uk/privacy/</loc><lastmod>2026-11-24</lastmod></url><url><loc>https://bohdanbeisiuk.com/uk/resources/outbound-readiness/</loc><lastmod>2026-11-24</lastmod></url><url><loc>https://bohdanbeisiuk.com/uk/blog/</loc><lastmod>2026-12-03</lastmod></url>  <url><loc>https://bohdanbeisiuk.com/uk/blog/business-partners-ukraine/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://bohdanbeisiuk.com/uk/blog/ukraine-energy-business-opportunities/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://bohdanbeisiuk.com/uk/blog/ukraine-reconstruction-projects/</loc><lastmod>2026-12-03</lastmod></url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/blog-post-12.html</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/blog-post-13.html</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/blog-post-14.html</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/blog-post-15.html</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/blog-post-2.html</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/blog-post-3.html</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/blog-post-4.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/blog-post-5.html</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/blog-post-6.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/blog-post-7.html</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/blog-post-8.html</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/blog-post-9.html</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/blog/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/case-studies/designrush/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/cold-outbound/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/outbound-audit/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/privacy/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/resources/outbound-readiness/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/services/bd-mentoring/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/services/fractional-head-of-bd/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/services/ukraine-market-entry/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/uk/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/uk/blog/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/uk/blog/business-partners-ukraine/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/uk/blog/ukraine-energy-business-opportunities/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/uk/blog/ukraine-reconstruction-projects/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/uk/case-studies/designrush/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/uk/cold-outbound/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/uk/outbound-audit/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/uk/privacy/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/uk/resources/outbound-readiness/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/uk/services/bd-mentoring/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/uk/services/fractional-head-of-bd/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://bohdanbeisiuk.com/uk/services/ukraine-market-entry/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
 </urlset>
