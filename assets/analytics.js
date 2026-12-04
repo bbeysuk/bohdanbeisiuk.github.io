@@ -19,6 +19,10 @@
   script.async = true;
   script.src = 'https://www.googletagmanager.com/gtag/js?id=G-6BQRP4ZKMW';
   document.head.appendChild(script);
+  if (new URLSearchParams(location.search).get('googsrc') === 'ai-uk') {
+    window.bbTrack('google_ai_uk_landing');
+  }
+
   document.addEventListener('click', event => {
     const link = event.target.closest && event.target.closest('a[href]');
     if (!link) return;
